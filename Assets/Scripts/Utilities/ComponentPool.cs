@@ -11,8 +11,12 @@ namespace NeonCaliber.Utilities
         public ComponentPool(T prefab, Transform parent, int defaultCapacity = 32, int maxSize = 512)
         {
             _pool = new ObjectPool<T>(
-                createFunc: () => Object.Instantiate(prefab, parent),
-                actionOnGet: item => item.gameObject.SetActive(true),
+                createFunc: () =>
+                {
+                    T item = Object.Instantiate(prefab, parent);
+                    item.gameObject.SetActive(false);
+                    return item;
+                },
                 actionOnRelease: item => item.gameObject.SetActive(false),
                 actionOnDestroy: item => { if (item != null) Object.Destroy(item.gameObject); },
                 collectionCheck: false,
@@ -20,8 +24,25 @@ namespace NeonCaliber.Utilities
                 maxSize: maxSize);
         }
 
-        public T Get() => _pool.Get();
+        /// <summary>Get an active instance (position unchanged).</summary>
+        public T Get()
+        {
+            T item = _pool.Get();
+            item.gameObject.SetActive(true);
+            return item;
+        }
+
+        /// <summary>Get an instance placed at <paramref name="position"/> before it is activated.</summary>
+        public T Get(Vector3 position)
+        {
+            T item = _pool.Get();
+            item.transform.position = position;
+            item.gameObject.SetActive(true);
+            return item;
+        }
+
         public void Release(T item) => _pool.Release(item);
         public int CountActive => _pool.CountActive;
+        public int CountInactive => _pool.CountInactive;
     }
 }
