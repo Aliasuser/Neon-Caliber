@@ -19,6 +19,7 @@ GameObject:
   - component: {fileID: 7231081409468916459}
   - component: {fileID: 1781764109645513224}
   - component: {fileID: 6284143853294041021}
+  - component: {fileID: 4058155348064727815}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -235,6 +236,19 @@ MonoBehaviour:
   - {fileID: 1193184196648549634}
   - {fileID: 1164967823670039650}
   _body: {fileID: 5165934360980748601}
+--- !u!114 &4058155348064727815
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000197505106751577}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c8651613302f5e4f9fb8389c99d560e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Player.PlayerExperience
+  _curve: {fileID: 11400000, guid: ae5f4f49e4eefdf4eb1acbf1800f08e5, type: 2}
 --- !u!1 &2496513439432161594
 GameObject:
   m_ObjectHideFlags: 0

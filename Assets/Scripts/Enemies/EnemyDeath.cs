@@ -1,13 +1,17 @@
 using System;
 using NeonCaliber.Combat;
+using NeonCaliber.Core;
 using UnityEngine;
 
 namespace NeonCaliber.Enemies
 {
-    /// <summary>Removes the enemy when its Health runs out: back to its pool if spawned, else deactivated.</summary>
+    /// <summary>
+    /// On death: announces the kill on CombatEvents, then returns to its pool if spawned, else deactivates.
+    /// </summary>
     public class EnemyDeath : MonoBehaviour
     {
         [SerializeField] private Health _health;
+        [SerializeField] private EnemyData _data;
 
         private Action<EnemyDeath> _release;
 
@@ -19,6 +23,8 @@ namespace NeonCaliber.Enemies
 
         private void OnDied()
         {
+            CombatEvents.RaiseEnemyKilled(transform.position, _data != null ? _data.XpValue : 0);
+
             if (_release != null) _release(this);
             else gameObject.SetActive(false);
         }

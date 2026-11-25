@@ -177,6 +177,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Enemies.EnemyDeath
   _health: {fileID: 1039243094112613154}
+  _data: {fileID: 11400000, guid: ed2a88f9f21906e4f9ddb8953ff033fb, type: 2}
 --- !u!114 &2258150939821683706
 MonoBehaviour:
   m_ObjectHideFlags: 0

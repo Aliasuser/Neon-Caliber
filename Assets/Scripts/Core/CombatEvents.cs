@@ -14,10 +14,13 @@ namespace NeonCaliber.Core
         /// <summary>(reload duration in seconds).</summary>
         public static event Action<float> ReloadStarted;
         public static event Action ReloadFinished;
+        /// <summary>(position, xp value) when an enemy dies.</summary>
+        public static event Action<Vector2, int> EnemyKilled;
 
         public static void RaiseShotFired(Vector2 origin, Vector2 direction) => ShotFired?.Invoke(origin, direction);
         public static void RaiseReloadStarted(float duration) => ReloadStarted?.Invoke(duration);
         public static void RaiseReloadFinished() => ReloadFinished?.Invoke();
+        public static void RaiseEnemyKilled(Vector2 position, int xpValue) => EnemyKilled?.Invoke(position, xpValue);
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         private static void ResetSubscribers()
@@ -25,6 +28,7 @@ namespace NeonCaliber.Core
             ShotFired = null;
             ReloadStarted = null;
             ReloadFinished = null;
+            EnemyKilled = null;
         }
     }
 }
