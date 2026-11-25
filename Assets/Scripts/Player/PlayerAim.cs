@@ -2,16 +2,13 @@ using UnityEngine;
 
 namespace NeonCaliber.Player
 {
-    /// <summary>360° aim from mouse or right stick. Rotates the weapon pivot and flips the body sprite.</summary>
+    /// <summary>360° aim from mouse or right stick. Rotates the weapon pivot.</summary>
     public class PlayerAim : MonoBehaviour
     {
         private const float StickDeadZone = 0.25f;
 
         [SerializeField] private PlayerInputReader _input;
         [SerializeField] private Transform _weaponPivot;
-        [SerializeField] private SpriteRenderer _bodySprite;
-        [Tooltip("Enable if the side-facing frames are drawn facing right.")]
-        [SerializeField] private bool _spriteFacesRight = true;
 
         private Camera _camera;
 
@@ -25,9 +22,6 @@ namespace NeonCaliber.Player
 
             float angle = Mathf.Atan2(AimDirection.y, AimDirection.x) * Mathf.Rad2Deg;
             _weaponPivot.rotation = Quaternion.Euler(0f, 0f, angle);
-
-            if (_bodySprite != null && Mathf.Abs(AimDirection.x) > 0.01f)
-                _bodySprite.flipX = (AimDirection.x < 0f) == _spriteFacesRight;
         }
 
         private Vector2 ReadAimDirection()
