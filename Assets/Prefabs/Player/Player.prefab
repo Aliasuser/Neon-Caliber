@@ -16,6 +16,9 @@ GameObject:
   - component: {fileID: 6031841459821074102}
   - component: {fileID: 581268750671956626}
   - component: {fileID: 1193184196648549634}
+  - component: {fileID: 7231081409468916459}
+  - component: {fileID: 1781764109645513224}
+  - component: {fileID: 6284143853294041021}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -180,6 +183,58 @@ MonoBehaviour:
   _body: {fileID: 5165934360980748601}
   _walkSpeedThreshold: 0.1
   _sideFramesFaceRight: 0
+--- !u!114 &7231081409468916459
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000197505106751577}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d78e59165c3798d4098740b2322b8708, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Combat.Health
+  _maxHealth: 50
+  _invulnerableAfterHit: 1
+--- !u!114 &1781764109645513224
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000197505106751577}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45ab01866e7b13844a9539918592a4b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Combat.DamageFlash
+  _health: {fileID: 7231081409468916459}
+  _sprite: {fileID: 2237046134429606185}
+  _flashColor: {r: 1, g: 0.16470589, b: 0.52156866, a: 1}
+  _duration: 0.15
+--- !u!114 &6284143853294041021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000197505106751577}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cab7ff268eba1da47a32b129faae8d26, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Player.PlayerVitals
+  _character: {fileID: 11400000, guid: b6e05a06e3c7abf459f67e2aca3eae03, type: 2}
+  _health: {fileID: 7231081409468916459}
+  _disableOnDeath:
+  - {fileID: 2330047516857937117}
+  - {fileID: 581268750671956626}
+  - {fileID: 1698880148042011267}
+  - {fileID: 6031841459821074102}
+  - {fileID: 1193184196648549634}
+  - {fileID: 1164967823670039650}
+  _body: {fileID: 5165934360980748601}
 --- !u!1 &2496513439432161594
 GameObject:
   m_ObjectHideFlags: 0

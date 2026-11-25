@@ -8,5 +8,7 @@ namespace NeonCaliber.Enemies
         [Tooltip("World units per second.")]
         [Min(0f)] public float MoveSpeed = 2.2f;
         [Min(1f)] public float MaxHealth = 20f;
+        [Tooltip("Damage dealt to the player on touch.")]
+        [Min(0f)] public float ContactDamage = 1f;
     }
 }

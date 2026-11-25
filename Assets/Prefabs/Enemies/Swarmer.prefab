@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 7805296317688086574}
   - component: {fileID: 1508964080131235148}
   - component: {fileID: 7270079577180408217}
+  - component: {fileID: 2258150939821683706}
   m_Layer: 0
   m_Name: Swarmer
   m_TagString: Untagged
@@ -115,6 +116,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Combat.Health
   _maxHealth: 50
+  _invulnerableAfterHit: 0
 --- !u!114 &712254636718949705
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -175,6 +177,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Enemies.EnemyDeath
   _health: {fileID: 1039243094112613154}
+--- !u!114 &2258150939821683706
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3001367206805850861}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f311e510c9f55f54eb46ed9cd136d42f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Enemies.ContactDamage
+  _data: {fileID: 11400000, guid: ed2a88f9f21906e4f9ddb8953ff033fb, type: 2}
 --- !u!1 &5556596141201861522
 GameObject:
   m_ObjectHideFlags: 0

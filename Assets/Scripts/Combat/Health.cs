@@ -7,6 +7,10 @@ namespace NeonCaliber.Combat
     public class Health : MonoBehaviour, IDamageable
     {
         [SerializeField, Min(1f)] private float _maxHealth = 50f;
+        [Tooltip("Seconds of invulnerability after taking damage (0 = none).")]
+        [SerializeField, Min(0f)] private float _invulnerableAfterHit;
+
+        private float _invulnerableUntil;
 
         /// <summary>(damage taken, health remaining).</summary>
         public event Action<float, float> Damaged;
@@ -15,6 +19,7 @@ namespace NeonCaliber.Combat
         public float Max => _maxHealth;
         public float Current { get; private set; }
         public bool IsDead => Current <= 0f;
+        public bool IsInvulnerable => Time.time < _invulnerableUntil;
 
         private void Awake() => Current = _maxHealth;
 
@@ -26,13 +31,19 @@ namespace NeonCaliber.Combat
         }
 
         /// <summary>Refill to max. Call when respawning or reusing from a pool.</summary>
-        public void ResetHealth() => Current = _maxHealth;
+        public void ResetHealth()
+        {
+            Current = _maxHealth;
+            _invulnerableUntil = 0f;
+        }
 
         public void TakeDamage(float amount)
         {
-            if (IsDead || amount <= 0f) return;
+            if (IsDead || IsInvulnerable || amount <= 0f) return;
 
             Current = Mathf.Max(0f, Current - amount);
+            if (!IsDead && _invulnerableAfterHit > 0f) _invulnerableUntil = Time.time + _invulnerableAfterHit;
+
             Damaged?.Invoke(amount, Current);
             if (IsDead) Died?.Invoke();
         }
