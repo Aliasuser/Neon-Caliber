@@ -15,7 +15,7 @@ MonoBehaviour:
   ProjectilePrefab: {fileID: 107676543319145887, guid: 44d53f75a90eb2e47a501ab39bfcb708, type: 3}
   Range: 7
   Cooldown: 2.5
-  TelegraphTime: 0.6
+  WindUpTime: 0.35
   ProjectileSpeed: 7
   ProjectileLifetime: 2.5
   Damage: 1
