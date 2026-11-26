@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d1eff0891279464b8c4c4f066f09915, type: 3}
+  m_Name: Synergy_DroneBarrage
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Upgrades.SynergyData
+  Title: DRONE BARRAGE
+  Description: DRONES FIRE A BURST WHEN YOU RELOAD
+  RequiredA: {fileID: 11400000, guid: 23ea17a5ca6e43e4c84023d120c60f04, type: 2}
+  RequiredB: {fileID: 11400000, guid: 413156735c99b1f4cba19ef048377c8a, type: 2}
+  PerkPrefab: {fileID: 9146300872535557057, guid: 0aa131a9ae80a2547a2cc0af32badf32, type: 3}

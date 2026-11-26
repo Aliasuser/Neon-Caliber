@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d1eff0891279464b8c4c4f066f09915, type: 3}
+  m_Name: Synergy_Wildfire
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Upgrades.SynergyData
+  Title: WILDFIRE
+  Description: SHARDS, RINGS AND SUMMONS IGNITE TOO
+  RequiredA: {fileID: 11400000, guid: 7b3cb7a83481d7548ad920dd95ba3351, type: 2}
+  RequiredB: {fileID: 11400000, guid: 5d9b7fa1ee501b64babd211878131743, type: 2}
+  PerkPrefab: {fileID: 1685215016180879339, guid: a1525a3b80c9aa74ea9b95f5779b26e6, type: 3}

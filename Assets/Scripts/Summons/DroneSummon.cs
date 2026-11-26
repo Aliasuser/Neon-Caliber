@@ -55,6 +55,17 @@ namespace NeonCaliber.Summons
             Fire(((Vector2)(target.position - transform.position)).normalized);
         }
 
+        /// <summary>Fires a ring of bullets around the drone (used by the Drone Barrage synergy).</summary>
+        public void FireBurst(int count)
+        {
+            float offset = UnityEngine.Random.Range(0f, 360f / count);
+            for (int i = 0; i < count; i++)
+            {
+                float angle = (offset + i * 360f / count) * Mathf.Deg2Rad;
+                Fire(new Vector2(Mathf.Cos(angle), Mathf.Sin(angle)));
+            }
+        }
+
         private void Fire(Vector2 direction)
         {
             Vector2 origin = transform.position;
