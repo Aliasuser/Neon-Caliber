@@ -129,221 +129,243 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: pistols auto-Sheet_0
+      name: pistolsauto_00
       rect:
         serializedVersion: 2
-        x: 9
-        y: 7
-        width: 27
-        height: 23
+        x: 0
+        y: 0
+        width: 48
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f87703accd4c561b0800000000000000
-      internalID: -5663904503784507505
+      spriteID: 71e9c116a366e2349b5c1526a8277b6a
+      internalID: -2133689442
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: pistols auto-Sheet_1
+      name: pistolsauto_01
       rect:
         serializedVersion: 2
-        x: 55
-        y: 12
-        width: 38
-        height: 20
+        x: 48
+        y: 0
+        width: 48
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4c161caf9ed8ce210800000000000000
-      internalID: 1363620823260291524
+      spriteID: a20b43374c8bc074aa59d873b2328317
+      internalID: 939049247
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: pistols auto-Sheet_2
+      name: pistolsauto_02
       rect:
         serializedVersion: 2
-        x: 100
-        y: 12
-        width: 42
-        height: 19
+        x: 96
+        y: 0
+        width: 48
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4ed8635a78bcb2620800000000000000
-      internalID: 2750515780892659172
+      spriteID: c26363aa365c08148a0d10edc469eb0e
+      internalID: 1177550195
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: pistols auto-Sheet_3
+      name: pistolsauto_03
       rect:
         serializedVersion: 2
-        x: 143
-        y: 12
-        width: 50
-        height: 18
+        x: 144
+        y: 0
+        width: 48
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 19c112ac9e935d600800000000000000
-      internalID: 492363410548268177
+      spriteID: 08129c862cc985f4ba832f71c91ed511
+      internalID: 1492390689
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: pistols auto-Sheet_4
+      name: pistolsauto_04
       rect:
         serializedVersion: 2
-        x: 193
-        y: 12
-        width: 46
-        height: 18
+        x: 192
+        y: 0
+        width: 48
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4092514e8b39ed5a0800000000000000
-      internalID: -6494591190311819004
+      spriteID: 48b4c959d1a4b3f4c93f9b3f2c86c569
+      internalID: -204632905
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: pistols auto-Sheet_5
+      name: pistolsauto_05
       rect:
         serializedVersion: 2
         x: 240
-        y: 12
+        y: 0
         width: 48
-        height: 19
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4a322227d94b2d640800000000000000
-      internalID: 5103339916081898404
+      spriteID: 9427fff8c3f1fa241b4bbf9bc0d827a7
+      internalID: 1047508856
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: pistols auto-Sheet_6
+      name: pistolsauto_06
       rect:
         serializedVersion: 2
-        x: 287
-        y: 10
-        width: 98
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1cc2c7c0fa9a8f050800000000000000
-      internalID: 5834599886552313025
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: pistols auto-Sheet_7
-      rect:
-        serializedVersion: 2
-        x: 389
-        y: 12
-        width: 38
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6edea394fb53270c0800000000000000
-      internalID: -4579538775398748698
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: pistols auto-Sheet_8
-      rect:
-        serializedVersion: 2
-        x: 431
-        y: 13
+        x: 288
+        y: 0
         width: 48
-        height: 17
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ea937d779f2993000800000000000000
-      internalID: 16205673827613102
+      spriteID: 034672f3fced6f049835fc4bdcc84b76
+      internalID: 1727714239
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: pistols auto-Sheet_9
+      name: pistolsauto_07
       rect:
         serializedVersion: 2
-        x: 479
-        y: 16
-        width: 49
-        height: 19
+        x: 336
+        y: 0
+        width: 48
+        height: 48
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: fad520b6afdf928b0800000000000000
-      internalID: -5176327044706706001
+      spriteID: eab9526a6088cb549b5268639a82acd9
+      internalID: -376095172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pistolsauto_08
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e42a614ff72dade4ba5a39cd666df15b
+      internalID: -366910688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pistolsauto_09
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8593bdb0282bbfc4ca9a114a5d62a908
+      internalID: -1670903981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pistolsauto_10
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 026fc6d0d6f37ce4fbb598e34a8710ea
+      internalID: -1894900742
       vertices: []
       indices: 
       edges: []
@@ -352,7 +374,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: cf9b2335f1ca2bd49b7fecfe78365c83
     internalID: 0
     vertices: []
     indices: 
@@ -372,6 +394,17 @@ TextureImporter:
       pistols auto-Sheet_7: -4579538775398748698
       pistols auto-Sheet_8: 16205673827613102
       pistols auto-Sheet_9: -5176327044706706001
+      pistolsauto_00: -2133689442
+      pistolsauto_01: 939049247
+      pistolsauto_02: 1177550195
+      pistolsauto_03: 1492390689
+      pistolsauto_04: -204632905
+      pistolsauto_05: 1047508856
+      pistolsauto_06: 1727714239
+      pistolsauto_07: -376095172
+      pistolsauto_08: -366910688
+      pistolsauto_09: -1670903981
+      pistolsauto_10: -1894900742
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

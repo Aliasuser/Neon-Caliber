@@ -10,6 +10,9 @@ namespace NeonCaliber.Player
 
         [Min(1)] public int MaxHealth = 5;
 
+        [Tooltip("Weapon equipped at the start of a run.")]
+        public NeonCaliber.Combat.WeaponData StartingWeapon;
+
         [Tooltip("XP gems within this distance fly to the player.")]
         [Min(0f)] public float PickupRadius = 2.5f;
     }

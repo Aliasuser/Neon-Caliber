@@ -1410,6 +1410,7 @@ MonoBehaviour:
   _timer: {fileID: 36351119}
   _upgrades: {fileID: 36351122}
   _playerShot: {fileID: 11400000, guid: c4e2b1e92ec79224a8981f58cb5ef207, type: 2}
+  _weapon: {fileID: 7907792318001725183}
   _enemyShot: {fileID: 11400000, guid: c13b8b42f2742424eabaf521e969ebc8, type: 2}
   _enemyHit: {fileID: 11400000, guid: f451127a1d5e67840be8511d8fe1667d, type: 2}
   _enemyDeath: {fileID: 11400000, guid: 806ca0856359f87489686575c2b69053, type: 2}

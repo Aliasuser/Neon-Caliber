@@ -12,11 +12,27 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: da68994c2679530459bace9fd75f88bb, type: 3}
   m_Name: Weapon_Pistol
   m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Combat.WeaponData
+  GunSprite: {fileID: 1622776877, guid: 0dae240fb7ea75c488a0b088a9c6f302, type: 3}
+  GunSpriteFacesLeft: 1
+  GunScale: 0.35
+  GunOffset: {x: 0.25125, y: 0.0109375}
+  MuzzleOffset: {x: 0.49, y: 0.0546875}
+  MuzzleFlashSprite: {fileID: 3490730811004903672, guid: b73f9f7bcbeaba448a9a3763e5eb56ee, type: 3}
+  MuzzleFlashDuration: 0.05
+  MuzzleFlashScale: 0.12
+  FireSound: {fileID: 0}
+  Automatic: 1
+  PelletsPerProjectileBonus: 1
+  MaxFanDegrees: 360
+  SpeedJitter: 0
   FireRate: 4
   ProjectilesPerShot: 1
   SpreadDegrees: 3
+  FanAngleStep: 12
   MagazineSize: 6
   ReloadTime: 1.1
+  Reload: 0
+  PerRoundTime: 0.35
   ProjectilePrefab: {fileID: 5012514486799836285, guid: 1dcaed7415db6584cbac63ca52025f8c, type: 3}
   Damage: 10
   ProjectileSpeed: 16

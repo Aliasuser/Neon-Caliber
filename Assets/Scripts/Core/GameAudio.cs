@@ -18,6 +18,8 @@ namespace NeonCaliber.Core
 
         [Header("Combat")]
         [SerializeField] private SoundEffect _playerShot;
+        [Tooltip("Optional. Lets the equipped weapon override the shot sound.")]
+        [SerializeField] private NeonCaliber.Combat.WeaponController _weapon;
         [SerializeField] private SoundEffect _enemyShot;
         [SerializeField] private SoundEffect _enemyHit;
         [SerializeField] private SoundEffect _enemyDeath;
@@ -67,7 +69,13 @@ namespace NeonCaliber.Core
             _upgrades.UpgradeChosen -= OnUpgradeChosen;
         }
 
-        private void OnShotFired(Vector2 origin, Vector2 direction) => _sfx.Play(_playerShot);
+        private void OnShotFired(Vector2 origin, Vector2 direction)
+        {
+            SoundEffect sound = _weapon != null && _weapon.Current != null && _weapon.Current.FireSound != null
+                ? _weapon.Current.FireSound
+                : _playerShot;
+            _sfx.Play(sound);
+        }
         private void OnEnemyShot(Vector2 origin) => _sfx.Play(_enemyShot);
         private void OnEnemyHit(ProjectileHit hit) => _sfx.Play(_enemyHit);
         private void OnEnemyKilled(Vector2 position, int xp) => _sfx.Play(_enemyDeath);

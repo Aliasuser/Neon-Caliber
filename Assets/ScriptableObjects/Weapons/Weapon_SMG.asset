@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da68994c2679530459bace9fd75f88bb, type: 3}
+  m_Name: Weapon_SMG
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Combat.WeaponData
+  GunSprite: {fileID: 939049247, guid: 4485bbae143785941a2756e64b6ddad5, type: 3}
+  GunSpriteFacesLeft: 1
+  GunScale: 0.3
+  GunOffset: {x: 0.082499996, y: 0.009375}
+  MuzzleOffset: {x: 0.4025, y: 0.0375}
+  MuzzleFlashSprite: {fileID: 3490730811004903672, guid: b73f9f7bcbeaba448a9a3763e5eb56ee, type: 3}
+  MuzzleFlashDuration: 0.05
+  MuzzleFlashScale: 0.12
+  FireSound: {fileID: 0}
+  Automatic: 1
+  PelletsPerProjectileBonus: 1
+  MaxFanDegrees: 360
+  SpeedJitter: 0.05
+  FireRate: 10
+  ProjectilesPerShot: 1
+  SpreadDegrees: 10
+  FanAngleStep: 7
+  MagazineSize: 30
+  ReloadTime: 1.6
+  Reload: 0
+  PerRoundTime: 0.35
+  ProjectilePrefab: {fileID: 5012514486799836285, guid: 1dcaed7415db6584cbac63ca52025f8c, type: 3}
+  Damage: 5
+  ProjectileSpeed: 15
+  ProjectileLifetime: 0.8
+  FiringMoveSpeedMultiplier: 0.8
+  FiringSlowdownLinger: 0.15

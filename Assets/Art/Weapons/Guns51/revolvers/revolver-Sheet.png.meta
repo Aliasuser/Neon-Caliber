@@ -144,331 +144,331 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: revolver-Sheet_0
+      name: revolvers_00
       rect:
         serializedVersion: 2
-        x: 1
-        y: 8
-        width: 29
-        height: 15
+        x: 0
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a2ca2235dd67ca850800000000000000
-      internalID: 6389612664286522410
+      spriteID: 37583a64225413342b7f306390e0b2a7
+      internalID: 2084269166
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: revolver-Sheet_1
+      name: revolvers_01
       rect:
         serializedVersion: 2
-        x: 35
-        y: 9
-        width: 24
-        height: 15
+        x: 32
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c7256bfa4640050f0800000000000000
-      internalID: -1130398675978792324
+      spriteID: bbba88b3c7db1264f99760f15fb02dda
+      internalID: 488762797
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: revolver-Sheet_2
+      name: revolvers_02
       rect:
         serializedVersion: 2
-        x: 68
-        y: 6
-        width: 23
-        height: 16
+        x: 64
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 101967bba637acc00800000000000000
-      internalID: 921675975999525121
+      spriteID: 184bc308dcb432b47a8e4c9710719cc8
+      internalID: -1791628102
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: revolver-Sheet_3
+      name: revolvers_03
       rect:
         serializedVersion: 2
-        x: 100
-        y: 6
-        width: 23
-        height: 16
+        x: 96
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 516afdb9c164bb820800000000000000
-      internalID: 2935016670850164245
+      spriteID: b54a29a061e7a994db81112cef65bd18
+      internalID: -43937450
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: revolver-Sheet_4
+      name: revolvers_04
       rect:
         serializedVersion: 2
-        x: 132
-        y: 6
-        width: 23
-        height: 16
+        x: 128
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4d7f74d57c8dcd510800000000000000
-      internalID: 1575372320447920084
+      spriteID: 41d592dd9e1b4a841b4fd3412fdf74bd
+      internalID: 1179335466
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: revolver-Sheet_5
+      name: revolvers_05
       rect:
         serializedVersion: 2
-        x: 166
-        y: 6
-        width: 23
-        height: 15
+        x: 160
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 80a5eb7a50c13c8f0800000000000000
-      internalID: -521542321230161400
+      spriteID: 58823c38efd3d2a4780be4d47b88ed39
+      internalID: 1606556307
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: revolver-Sheet_6
+      name: revolvers_06
       rect:
         serializedVersion: 2
-        x: 198
-        y: 6
-        width: 23
-        height: 15
+        x: 192
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 11813a21091a27fe0800000000000000
-      internalID: -1192713311139719151
+      spriteID: 9ff1f1300e0950c4f9fd60af33400a57
+      internalID: -639831115
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: revolver-Sheet_7
+      name: revolvers_07
       rect:
         serializedVersion: 2
-        x: 230
-        y: 6
-        width: 20
-        height: 16
+        x: 224
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: b72aadfebc64f34c0800000000000000
-      internalID: -4305644877026516357
+      spriteID: c1177e9ec3a12924f9b03797f434edca
+      internalID: 573834636
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: revolver-Sheet_8
+      name: revolvers_08
       rect:
         serializedVersion: 2
         x: 256
-        y: 4
-        width: 33
-        height: 18
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5e934c3fe7b6909d0800000000000000
-      internalID: -2807594699689018907
+      spriteID: 0888b78bf30a94b4e897fdbe720174db
+      internalID: 337719358
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: revolver-Sheet_9
+      name: revolvers_09
       rect:
         serializedVersion: 2
-        x: 290
-        y: 8
-        width: 25
-        height: 14
+        x: 288
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7fcafe01c4851dda0800000000000000
-      internalID: -5921854951290589961
+      spriteID: 15777a0da587159409c2ef4f843a41aa
+      internalID: -265840057
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: revolver-Sheet_10
+      name: revolvers_10
       rect:
         serializedVersion: 2
-        x: 324
-        y: 5
-        width: 23
-        height: 17
+        x: 320
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e2522b88c30d9b4d0800000000000000
-      internalID: -3118232308567366354
+      spriteID: 65714c1503fd41e4baea70e670e63675
+      internalID: -1985279074
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: revolver-Sheet_11
+      name: revolvers_11
       rect:
         serializedVersion: 2
-        x: 351
-        y: 6
-        width: 34
-        height: 15
+        x: 352
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4611f2ee3928e3be0800000000000000
-      internalID: -1495614454372560540
+      spriteID: dfa348a44ad05ab4ca70ad9b8fd4bacb
+      internalID: 1816474121
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: revolver-Sheet_12
+      name: revolvers_12
       rect:
         serializedVersion: 2
-        x: 386
-        y: 5
-        width: 31
-        height: 17
+        x: 384
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f79b0ee26a65ec6d0800000000000000
-      internalID: -2968339832639538817
+      spriteID: 685e2a03a3425ec4fa32636574fb8f87
+      internalID: -745894776
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: revolver-Sheet_13
+      name: revolvers_13
       rect:
         serializedVersion: 2
-        x: 419
-        y: 8
-        width: 28
-        height: 14
+        x: 416
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 31e87a1e6803f8c10800000000000000
-      internalID: 2057916910601211411
+      spriteID: 53f2ce2e69c06514d8059d72a84e5c2e
+      internalID: 2106516852
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: revolver-Sheet_14
+      name: revolvers_14
       rect:
         serializedVersion: 2
-        x: 447
-        y: 6
-        width: 33
-        height: 17
+        x: 448
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e7d651fd985d5fb10800000000000000
-      internalID: 2014751196448124286
+      spriteID: e6b97949262d59844a54d339c379c0df
+      internalID: 462832380
       vertices: []
       indices: 
       edges: []
@@ -477,7 +477,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: e4eb5931fa032964a9793933f5467b33
     internalID: 0
     vertices: []
     indices: 
@@ -502,6 +502,21 @@ TextureImporter:
       revolver-Sheet_7: -4305644877026516357
       revolver-Sheet_8: -2807594699689018907
       revolver-Sheet_9: -5921854951290589961
+      revolvers_00: 2084269166
+      revolvers_01: 488762797
+      revolvers_02: -1791628102
+      revolvers_03: -43937450
+      revolvers_04: 1179335466
+      revolvers_05: 1606556307
+      revolvers_06: -639831115
+      revolvers_07: 573834636
+      revolvers_08: 337719358
+      revolvers_09: -265840057
+      revolvers_10: -1985279074
+      revolvers_11: 1816474121
+      revolvers_12: -745894776
+      revolvers_13: 2106516852
+      revolvers_14: 462832380
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

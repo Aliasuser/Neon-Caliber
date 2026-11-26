@@ -14,3 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Player.CharacterData
   MoveSpeed: 4.5
   MaxHealth: 5
+  StartingWeapon: {fileID: 11400000, guid: 8bbdce7126470b244a627bf8d777bef8, type: 2}
+  PickupRadius: 2.5
