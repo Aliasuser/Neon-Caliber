@@ -1211,6 +1211,83 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &867387243
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 867387246}
+  - component: {fileID: 867387245}
+  - component: {fileID: 867387244}
+  m_Layer: 0
+  m_Name: Audio
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &867387244
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 867387243}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4a71d005d37f164abdc42b36ef099e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Core.GameAudio
+  _sfx: {fileID: 867387245}
+  _playerHealth: {fileID: 7907792318001725182}
+  _experience: {fileID: 7907792318001725184}
+  _timer: {fileID: 36351119}
+  _upgrades: {fileID: 36351122}
+  _playerShot: {fileID: 11400000, guid: c4e2b1e92ec79224a8981f58cb5ef207, type: 2}
+  _enemyShot: {fileID: 11400000, guid: c13b8b42f2742424eabaf521e969ebc8, type: 2}
+  _enemyHit: {fileID: 11400000, guid: f451127a1d5e67840be8511d8fe1667d, type: 2}
+  _enemyDeath: {fileID: 11400000, guid: 806ca0856359f87489686575c2b69053, type: 2}
+  _explosion: {fileID: 11400000, guid: 1fb9c148cc2b3bb409f3c347f1b4b879, type: 2}
+  _playerHurt: {fileID: 11400000, guid: 6436ef4dd15846841aa2a0041a71d1f3, type: 2}
+  _reloadStart: {fileID: 11400000, guid: e7bd45db0c2912a44839899ae2c50307, type: 2}
+  _reloadEnd: {fileID: 11400000, guid: c8dc772c27b2f5e49ad7b96dc41c36d4, type: 2}
+  _xpPickup: {fileID: 11400000, guid: 436daf1cbbff3d9448b7426eec2be8c8, type: 2}
+  _levelUp: {fileID: 11400000, guid: 9381fe2adc3ddac44a61a8fb066a591c, type: 2}
+  _upgradePicked: {fileID: 11400000, guid: c45a1f39e48d3e54e8c1d91ec245e0ae, type: 2}
+  _runDeath: {fileID: 11400000, guid: b4438b6446881304abe1333a79a4ff96, type: 2}
+  _runVictory: {fileID: 11400000, guid: 385123a826ddbcf4e8febed16a35534e, type: 2}
+--- !u!114 &867387245
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 867387243}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3821706059bbd1a46b1fee78350e5b02, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Core.SfxPlayer
+  _voices: 24
+  _masterVolume: 1
+--- !u!4 &867387246
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 867387243}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &933064300
 GameObject:
   m_ObjectHideFlags: 0
@@ -1370,6 +1447,155 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7db37864c0ae69040b701de61bb475cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.UI.UpgradeCardView
+--- !u!1 &1034454682
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1034454685}
+  - component: {fileID: 1034454684}
+  - component: {fileID: 1034454683}
+  m_Layer: 0
+  m_Name: Music
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1034454683
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1034454682}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8961049d33748e640af0023fa86f84b9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Core.MusicPlayer
+  _track: {fileID: 8300000, guid: 033701c3d1e4ab244abfed689907ff47, type: 3}
+  _volume: 0.35
+  _draftDuck: 0.5
+  _fadeSeconds: 1.2
+  _playerHealth: {fileID: 7907792318001725182}
+  _timer: {fileID: 36351119}
+  _upgrades: {fileID: 36351122}
+--- !u!82 &1034454684
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1034454682}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &1034454685
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1034454682}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1074824245
 GameObject:
   m_ObjectHideFlags: 0
@@ -91867,3 +92093,5 @@ SceneRoots:
   - {fileID: 933064302}
   - {fileID: 36351116}
   - {fileID: 1087398423}
+  - {fileID: 867387246}
+  - {fileID: 1034454685}

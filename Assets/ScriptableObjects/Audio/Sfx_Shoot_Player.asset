@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1272127673b13944b6cc29648a082b2, type: 3}
+  m_Name: Sfx_Shoot_Player
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Core.SoundEffect
+  Clips:
+  - {fileID: 8300000, guid: a6af3936f9f29454aa58bbe9cfa56351, type: 3}
+  - {fileID: 8300000, guid: dbd2967387ad6ef4a963450c839f9d0b, type: 3}
+  - {fileID: 8300000, guid: 9278db9d26a8faa4eb7528d81b9b82da, type: 3}
+  - {fileID: 8300000, guid: 78c38645654a46d4b939bd699d5d6458, type: 3}
+  Volume: 0.22
+  PitchRange: {x: 0.95, y: 1.08}
+  MinInterval: 0.06

@@ -68,6 +68,7 @@ namespace NeonCaliber.Enemies
             {
                 _pool.Get(origin).Launch(origin, toTarget.normalized, _attack.ProjectileSpeed, _attack.Damage,
                     _attack.ProjectileLifetime, transform.root, _releaseToPool, PlayerTag);
+                Core.CombatEvents.RaiseEnemyProjectileFired(origin);
             }
             EndAttack();
             _nextAttackTime = Time.time + _attack.Cooldown;

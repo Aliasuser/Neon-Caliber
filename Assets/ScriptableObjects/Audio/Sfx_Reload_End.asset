@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1272127673b13944b6cc29648a082b2, type: 3}
+  m_Name: Sfx_Reload_End
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Core.SoundEffect
+  Clips:
+  - {fileID: 8300000, guid: 077e53215718ddd4db3f76d67a15cd7d, type: 3}
+  - {fileID: 8300000, guid: 42e5ddda32a7da9448acc3936de3653a, type: 3}
+  - {fileID: 8300000, guid: 41b6612977fc9444ba85f6a56ccb0445, type: 3}
+  - {fileID: 8300000, guid: f26da24daecc718438782bd4a60bf0ea, type: 3}
+  Volume: 0.55
+  PitchRange: {x: 0.95, y: 1.05}
+  MinInterval: 0.1

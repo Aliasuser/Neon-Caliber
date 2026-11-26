@@ -26,6 +26,8 @@ namespace NeonCaliber.Upgrades
         /// <summary>(offered upgrades) — show the cards.</summary>
         public event Action<IReadOnlyList<UpgradeData>> DraftOpened;
         public event Action DraftClosed;
+        /// <summary>(upgrade) every time a card is picked.</summary>
+        public event Action<UpgradeData> UpgradeChosen;
 
         public bool IsDraftOpen { get; private set; }
 
@@ -63,6 +65,7 @@ namespace NeonCaliber.Upgrades
             _stacks[upgrade] = StacksOf(upgrade) + 1;
             if (upgrade.Stat != StatType.None) _stats.Add(upgrade.Stat, upgrade.Amount);
             if (upgrade.PerkPrefab != null && StacksOf(upgrade) == 1) Instantiate(upgrade.PerkPrefab, transform);
+            UpgradeChosen?.Invoke(upgrade);
             _pendingDrafts--;
 
             if (_pendingDrafts > 0)

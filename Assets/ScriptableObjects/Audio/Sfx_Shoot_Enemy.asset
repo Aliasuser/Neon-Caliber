@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1272127673b13944b6cc29648a082b2, type: 3}
+  m_Name: Sfx_Shoot_Enemy
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Core.SoundEffect
+  Clips:
+  - {fileID: 8300000, guid: c035bd71bf1cd0b4f9f7230e8ab70f51, type: 3}
+  - {fileID: 8300000, guid: 647b3c013d394dd41923e605bbe29223, type: 3}
+  - {fileID: 8300000, guid: cabd3c00bc9343744b0601942b0fee57, type: 3}
+  - {fileID: 8300000, guid: 414d17a72937e0d4c9b7c55acaf5a120, type: 3}
+  Volume: 0.3
+  PitchRange: {x: 0.95, y: 1.05}
+  MinInterval: 0.08

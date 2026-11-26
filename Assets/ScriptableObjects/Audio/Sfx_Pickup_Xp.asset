@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1272127673b13944b6cc29648a082b2, type: 3}
+  m_Name: Sfx_Pickup_Xp
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Core.SoundEffect
+  Clips:
+  - {fileID: 8300000, guid: 5c40170de07ab8e4fae9938ad8ffb648, type: 3}
+  - {fileID: 8300000, guid: 4a017b03f94e61948a330fe48ea146d3, type: 3}
+  - {fileID: 8300000, guid: 5727f3535da459740b5ca9f25950afaa, type: 3}
+  - {fileID: 8300000, guid: 38d11d3158337a64a886b4ea76b2f00a, type: 3}
+  Volume: 0.22
+  PitchRange: {x: 1, y: 1.15}
+  MinInterval: 0.06
