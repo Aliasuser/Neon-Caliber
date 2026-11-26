@@ -15,6 +15,9 @@ namespace NeonCaliber.Upgrades
         public float Amount = 0.1f;
         [Min(1)] public int MaxStacks = 5;
 
+        [Tooltip("Rarer cards show up less often in the draft.")]
+        public UpgradeRarity Rarity = UpgradeRarity.Common;
+
         [Header("Skill Tree")]
         public UpgradeTree Tree = UpgradeTree.None;
         [Range(0, 3)] public int Tier;

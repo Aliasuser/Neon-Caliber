@@ -17,10 +17,13 @@ namespace NeonCaliber.Upgrades
         [SerializeField] private PlayerInputReader _input;
         [SerializeField] private List<UpgradeData> _upgradePool = new List<UpgradeData>();
         [SerializeField, Min(1)] private int _choicesPerDraft = 3;
+        [Tooltip("Optional. Rarity weights for offers; without it every card is equally likely.")]
+        [SerializeField] private UpgradeRarityTable _rarities;
 
         private readonly Dictionary<UpgradeData, int> _stacks = new Dictionary<UpgradeData, int>();
         private readonly List<UpgradeData> _offers = new List<UpgradeData>();
         private readonly List<UpgradeData> _candidates = new List<UpgradeData>();
+        private readonly List<UpgradeData> _owned = new List<UpgradeData>();
         private int _pendingDrafts;
 
         /// <summary>(offered upgrades) — show the cards.</summary>
@@ -30,6 +33,9 @@ namespace NeonCaliber.Upgrades
         public event Action<UpgradeData> UpgradeChosen;
 
         public bool IsDraftOpen { get; private set; }
+        /// <summary>Every upgrade picked at least once, in pick order.</summary>
+        public IReadOnlyList<UpgradeData> Owned => _owned;
+        public UpgradeRarityTable Rarities => _rarities;
 
         public int StacksOf(UpgradeData upgrade) => _stacks.TryGetValue(upgrade, out int n) ? n : 0;
 
@@ -63,6 +69,7 @@ namespace NeonCaliber.Upgrades
             if (!IsDraftOpen || !_offers.Contains(upgrade)) return;
 
             _stacks[upgrade] = StacksOf(upgrade) + 1;
+            if (StacksOf(upgrade) == 1) _owned.Add(upgrade);
             if (upgrade.Stat != StatType.None) _stats.Add(upgrade.Stat, upgrade.Amount);
             if (upgrade.PerkPrefab != null && StacksOf(upgrade) == 1) Instantiate(upgrade.PerkPrefab, transform);
             UpgradeChosen?.Invoke(upgrade);
@@ -93,12 +100,30 @@ namespace NeonCaliber.Upgrades
                 if (u != null && StacksOf(u) < u.MaxStacks && (u.Prerequisite == null || StacksOf(u.Prerequisite) > 0))
                     _candidates.Add(u);
 
+            // Weighted by rarity, without repeats: rarer cards turn up less often.
             while (_offers.Count < _choicesPerDraft && _candidates.Count > 0)
             {
-                int i = UnityEngine.Random.Range(0, _candidates.Count);
+                int i = PickWeightedIndex();
                 _offers.Add(_candidates[i]);
                 _candidates.RemoveAt(i);
             }
+        }
+
+        private float WeightOf(UpgradeData u) => _rarities != null ? _rarities.WeightOf(u.Rarity) : 1f;
+
+        private int PickWeightedIndex()
+        {
+            float total = 0f;
+            for (int i = 0; i < _candidates.Count; i++) total += WeightOf(_candidates[i]);
+            if (total <= 0f) return UnityEngine.Random.Range(0, _candidates.Count);
+
+            float roll = UnityEngine.Random.value * total;
+            for (int i = 0; i < _candidates.Count; i++)
+            {
+                roll -= WeightOf(_candidates[i]);
+                if (roll <= 0f) return i;
+            }
+            return _candidates.Count - 1;
         }
     }
 }

@@ -17,6 +17,7 @@ MonoBehaviour:
   Stat: 9
   Amount: 0
   MaxStacks: 1
+  Rarity: 2
   Tree: 4
   Tier: 2
   Prerequisite: {fileID: 11400000, guid: 413156735c99b1f4cba19ef048377c8a, type: 2}

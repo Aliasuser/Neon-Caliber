@@ -17,3 +17,8 @@ MonoBehaviour:
   Stat: 2
   Amount: 0.1
   MaxStacks: 5
+  Rarity: 0
+  Tree: 0
+  Tier: 0
+  Prerequisite: {fileID: 0}
+  PerkPrefab: {fileID: 0}

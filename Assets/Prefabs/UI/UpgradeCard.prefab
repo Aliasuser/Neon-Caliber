@@ -288,6 +288,7 @@ GameObject:
   - component: {fileID: 1544541259150381454}
   - component: {fileID: 5537903687546382043}
   - component: {fileID: 9189352274234083051}
+  - component: {fileID: 5648061236785255208}
   m_Layer: 0
   m_Name: UpgradeCard
   m_TagString: Untagged
@@ -430,6 +431,20 @@ MonoBehaviour:
   _title: {fileID: 4580064557321137032}
   _description: {fileID: 4024072681630160768}
   _stacks: {fileID: 4939008461620868469}
+  _group: {fileID: 5648061236785255208}
+  _lockedAlpha: 0.45
+--- !u!225 &5648061236785255208
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5896685015598687443}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &6761277816568592070
 GameObject:
   m_ObjectHideFlags: 0
