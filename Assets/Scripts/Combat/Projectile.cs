@@ -10,17 +10,20 @@ namespace NeonCaliber.Combat
         private Rigidbody2D _body;
         private Action<Projectile> _release;
         private Transform _ownerRoot;
+        private string _targetTag;
         private float _damage;
         private float _despawnTime;
         private bool _released;
 
         private void Awake() => _body = GetComponent<Rigidbody2D>();
 
+        /// <param name="targetTag">If set, only objects with this tag are damaged (e.g. "Player" for enemy shots).</param>
         public void Launch(Vector2 position, Vector2 direction, float speed, float damage, float lifetime,
-            Transform ownerRoot, Action<Projectile> release)
+            Transform ownerRoot, Action<Projectile> release, string targetTag = null)
         {
             _release = release;
             _ownerRoot = ownerRoot;
+            _targetTag = targetTag;
             _damage = damage;
             _despawnTime = Time.time + lifetime;
             _released = false;
@@ -39,6 +42,7 @@ namespace NeonCaliber.Combat
         private void OnTriggerEnter2D(Collider2D other)
         {
             if (_released || other.transform.root == _ownerRoot) return;
+            if (!string.IsNullOrEmpty(_targetTag) && !other.CompareTag(_targetTag)) return;
             if (!other.TryGetComponent(out IDamageable target)) return;
 
             target.TakeDamage(_damage);

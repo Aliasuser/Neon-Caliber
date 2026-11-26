@@ -8,6 +8,7 @@ namespace NeonCaliber.Enemies
     public class EnemyChaser : MonoBehaviour
     {
         private const string PlayerTag = "Player";
+        private const float RetreatFraction = 0.6f;
 
         [SerializeField] private EnemyData _data;
         [SerializeField] private Health _health;
@@ -46,7 +47,21 @@ namespace NeonCaliber.Enemies
             }
 
             Vector2 toTarget = (Vector2)_target.position - _body.position;
-            _body.linearVelocity = toTarget.sqrMagnitude > 0.01f ? toTarget.normalized * _data.MoveSpeed : Vector2.zero;
+            float distance = toTarget.magnitude;
+            if (distance < 0.1f)
+            {
+                _body.linearVelocity = Vector2.zero;
+                return;
+            }
+
+            float keep = _data.PreferredDistance;
+            float direction = 1f;                                   // approach
+            if (keep > 0f)
+            {
+                if (distance < keep * RetreatFraction) direction = -1f; // too close: back off
+                else if (distance <= keep) direction = 0f;              // in the band: hold
+            }
+            _body.linearVelocity = toTarget / distance * (_data.MoveSpeed * direction);
         }
     }
 }

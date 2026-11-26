@@ -17,6 +17,8 @@ MonoBehaviour:
     Weight: 4
   - Prefab: {fileID: 3695437182110641335, guid: 82a050289a1ebe642b2ae113f19115ec, type: 3}
     Weight: 1
+  - Prefab: {fileID: 2567120257554644819, guid: db77883ae1fe2f846b2acb873f793339, type: 3}
+    Weight: 1
   SpawnInterval: 1
   MaxAlive: 25
   SpawnMargin: 1.5
