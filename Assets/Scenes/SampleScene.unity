@@ -465,6 +465,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 23ea17a5ca6e43e4c84023d120c60f04, type: 2}
   - {fileID: 11400000, guid: c67f13fc995b63a40aeb5666fa791fb2, type: 2}
   - {fileID: 11400000, guid: 5fa9e2c261b5e2d48b854fb4d9dda7e1, type: 2}
+  - {fileID: 11400000, guid: 5d9b7fa1ee501b64babd211878131743, type: 2}
+  - {fileID: 11400000, guid: f9062cfcfb6b94b478b1ef2a6d56e0e7, type: 2}
+  - {fileID: 11400000, guid: 7c66b54a17540c14c981b6c8f7fd48b7, type: 2}
   _choicesPerDraft: 3
 --- !u!1 &362402260
 GameObject:
@@ -1481,7 +1484,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Core.MusicPlayer
   _track: {fileID: 8300000, guid: 033701c3d1e4ab244abfed689907ff47, type: 3}
-  _volume: 0.35
+  _volume: 0.15
   _draftDuck: 0.5
   _fadeSeconds: 1.2
   _playerHealth: {fileID: 7907792318001725182}

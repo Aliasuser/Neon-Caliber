@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using NeonCaliber.Combat;
 using NeonCaliber.Core;
+using NeonCaliber.Utilities;
 using UnityEngine;
 
 namespace NeonCaliber.Enemies
@@ -65,7 +66,7 @@ namespace NeonCaliber.Enemies
 
             foreach (var hit in Hits)
             {
-                if (hit.transform.root == transform.root) continue;
+                if (hit.Entity() == transform) continue;
                 if (!hit.TryGetComponent(out IDamageable target)) continue;
                 target.TakeDamage(hit.CompareTag(PlayerTag) ? _explosion.PlayerDamage : _explosion.EnemyDamage);
             }

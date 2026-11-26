@@ -92,7 +92,7 @@ namespace NeonCaliber.Combat
                 float fan = (i - (count - 1) * 0.5f) * _weapon.FanAngleStep;
                 float offset = fan + UnityEngine.Random.Range(-0.5f, 0.5f) * _weapon.SpreadDegrees;
                 Vector2 direction = Quaternion.Euler(0f, 0f, offset) * _aim.AimDirection;
-                _pool.Get().Launch(origin, direction, speed, damage, _weapon.ProjectileLifetime, transform.root, _releaseToPool);
+                _pool.Get().Launch(origin, direction, speed, damage, _weapon.ProjectileLifetime, transform, _releaseToPool);
                 CombatEvents.RaiseShotFired(origin, direction);
             }
 

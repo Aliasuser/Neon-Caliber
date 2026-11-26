@@ -1,5 +1,6 @@
 using System;
 using NeonCaliber.Core;
+using NeonCaliber.Utilities;
 using UnityEngine;
 
 namespace NeonCaliber.Combat
@@ -59,7 +60,7 @@ namespace NeonCaliber.Combat
         private void OnTriggerEnter2D(Collider2D other)
         {
             if (_released) return;
-            Transform root = other.transform.root;
+            Transform root = other.Entity();
             if (root == _ownerRoot || root == _ignoreRoot) return;
             if (!string.IsNullOrEmpty(_targetTag) && !other.CompareTag(_targetTag)) return;
             if (!other.TryGetComponent(out IDamageable target)) return;

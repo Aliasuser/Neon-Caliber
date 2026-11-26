@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c4b6323832303c41a338a4a91d01e77, type: 3}
+  m_Name: Elemental_2_ChainLightning
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Upgrades.UpgradeData
+  Title: CHAIN LIGHTNING
+  Description: HITS ARC TO 2 NEARBY ENEMIES
+  Stat: 9
+  Amount: 0
+  MaxStacks: 1
+  Tree: 3
+  Tier: 2
+  Prerequisite: {fileID: 11400000, guid: 5d9b7fa1ee501b64babd211878131743, type: 2}
+  PerkPrefab: {fileID: 7459407089486191248, guid: 910d606ef54cad747a09203f6cdc1f5f, type: 3}

@@ -22,6 +22,8 @@ namespace NeonCaliber.Core
         public static event Action<Combat.ProjectileHit> PlayerProjectileHit;
         /// <summary>(origin) when an enemy fires a projectile.</summary>
         public static event Action<Vector2> EnemyProjectileFired;
+        /// <summary>(position) when an enemy dies while burning.</summary>
+        public static event Action<Vector2> BurningEnemyDied;
 
         public static void RaiseShotFired(Vector2 origin, Vector2 direction) => ShotFired?.Invoke(origin, direction);
         public static void RaiseReloadStarted(float duration) => ReloadStarted?.Invoke(duration);
@@ -30,6 +32,7 @@ namespace NeonCaliber.Core
         public static void RaiseExplosion(Vector2 center, float radius) => Explosion?.Invoke(center, radius);
         public static void RaisePlayerProjectileHit(Combat.ProjectileHit hit) => PlayerProjectileHit?.Invoke(hit);
         public static void RaiseEnemyProjectileFired(Vector2 origin) => EnemyProjectileFired?.Invoke(origin);
+        public static void RaiseBurningEnemyDied(Vector2 position) => BurningEnemyDied?.Invoke(position);
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         private static void ResetSubscribers()
@@ -41,6 +44,7 @@ namespace NeonCaliber.Core
             Explosion = null;
             PlayerProjectileHit = null;
             EnemyProjectileFired = null;
+            BurningEnemyDied = null;
         }
     }
 }

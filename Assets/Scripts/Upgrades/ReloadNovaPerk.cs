@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using NeonCaliber.Combat;
 using NeonCaliber.Core;
 using NeonCaliber.Player;
+using NeonCaliber.Utilities;
 using UnityEngine;
 
 namespace NeonCaliber.Upgrades
@@ -37,7 +38,7 @@ namespace NeonCaliber.Upgrades
             Physics2D.OverlapCircle(center, _radius, ContactFilter2D.noFilter, Hits);
             foreach (var hit in Hits)
             {
-                if (hit.transform.root == _player || hit.CompareTag(PlayerTag)) continue;
+                if (hit.Entity() == _player || hit.CompareTag(PlayerTag)) continue;
                 if (hit.TryGetComponent(out IDamageable target)) target.TakeDamage(damage);
             }
             Hits.Clear();
