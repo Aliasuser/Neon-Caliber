@@ -18,12 +18,15 @@ namespace NeonCaliber.Core
         public static event Action<Vector2, int> EnemyKilled;
         /// <summary>(center, radius) of any explosion.</summary>
         public static event Action<Vector2, float> Explosion;
+        /// <summary>A player-owned projectile damaged something.</summary>
+        public static event Action<Combat.ProjectileHit> PlayerProjectileHit;
 
         public static void RaiseShotFired(Vector2 origin, Vector2 direction) => ShotFired?.Invoke(origin, direction);
         public static void RaiseReloadStarted(float duration) => ReloadStarted?.Invoke(duration);
         public static void RaiseReloadFinished() => ReloadFinished?.Invoke();
         public static void RaiseEnemyKilled(Vector2 position, int xpValue) => EnemyKilled?.Invoke(position, xpValue);
         public static void RaiseExplosion(Vector2 center, float radius) => Explosion?.Invoke(center, radius);
+        public static void RaisePlayerProjectileHit(Combat.ProjectileHit hit) => PlayerProjectileHit?.Invoke(hit);
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         private static void ResetSubscribers()
@@ -33,6 +36,7 @@ namespace NeonCaliber.Core
             ReloadFinished = null;
             EnemyKilled = null;
             Explosion = null;
+            PlayerProjectileHit = null;
         }
     }
 }

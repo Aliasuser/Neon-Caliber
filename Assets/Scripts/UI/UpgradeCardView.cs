@@ -27,7 +27,13 @@ namespace NeonCaliber.UI
             _onPicked = onPicked;
             _title.text = upgrade.Title;
             _description.text = upgrade.Description;
-            _stacks.text = $"{currentStacks} / {upgrade.MaxStacks}";
+
+            string count = $"{currentStacks} / {upgrade.MaxStacks}";
+            _stacks.text = upgrade.Tree == UpgradeTree.None
+                ? count
+                : $"{upgrade.Tree.ToString().ToUpperInvariant()} {ToRoman(upgrade.Tier)}   {count}";
         }
+
+        private static string ToRoman(int tier) => tier switch { 1 => "I", 2 => "II", 3 => "III", _ => "" };
     }
 }

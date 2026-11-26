@@ -61,7 +61,8 @@ namespace NeonCaliber.Upgrades
             if (!IsDraftOpen || !_offers.Contains(upgrade)) return;
 
             _stacks[upgrade] = StacksOf(upgrade) + 1;
-            _stats.Add(upgrade.Stat, upgrade.Amount);
+            if (upgrade.Stat != StatType.None) _stats.Add(upgrade.Stat, upgrade.Amount);
+            if (upgrade.PerkPrefab != null && StacksOf(upgrade) == 1) Instantiate(upgrade.PerkPrefab, transform);
             _pendingDrafts--;
 
             if (_pendingDrafts > 0)
@@ -86,7 +87,8 @@ namespace NeonCaliber.Upgrades
             _offers.Clear();
             _candidates.Clear();
             foreach (var u in _upgradePool)
-                if (u != null && StacksOf(u) < u.MaxStacks) _candidates.Add(u);
+                if (u != null && StacksOf(u) < u.MaxStacks && (u.Prerequisite == null || StacksOf(u.Prerequisite) > 0))
+                    _candidates.Add(u);
 
             while (_offers.Count < _choicesPerDraft && _candidates.Count > 0)
             {

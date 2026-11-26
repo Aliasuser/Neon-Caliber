@@ -11,6 +11,8 @@ namespace NeonCaliber.Combat
         [Min(1)] public int ProjectilesPerShot = 1;
         [Tooltip("Random spread, total cone in degrees.")]
         [Range(0f, 90f)] public float SpreadDegrees = 3f;
+        [Tooltip("Degrees between bullets when several are fired per shot (fan).")]
+        [Range(0f, 45f)] public float FanAngleStep = 12f;
 
         [Header("Magazine")]
         [Min(1)] public int MagazineSize = 6;

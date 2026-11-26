@@ -20,6 +20,7 @@ namespace NeonCaliber.Player
 
         public void Add(StatType stat, float amount)
         {
+            if (stat == StatType.None) return;
             _bonus[(int)stat] += amount;
             Changed?.Invoke(stat, amount);
         }

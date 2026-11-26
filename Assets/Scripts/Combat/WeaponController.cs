@@ -85,9 +85,12 @@ namespace NeonCaliber.Combat
             float damage = _weapon.Damage * Mult(StatType.Damage);
             float speed = _weapon.ProjectileSpeed * Mult(StatType.ProjectileSpeed);
             Vector2 origin = _muzzle.position;
-            for (int i = 0; i < _weapon.ProjectilesPerShot; i++)
+            int count = Mathf.Max(1, _weapon.ProjectilesPerShot + Mathf.RoundToInt(Flat(StatType.ProjectileCount)));
+            for (int i = 0; i < count; i++)
             {
-                float offset = UnityEngine.Random.Range(-0.5f, 0.5f) * _weapon.SpreadDegrees;
+                // Evenly fanned around the aim direction, plus a little random spread.
+                float fan = (i - (count - 1) * 0.5f) * _weapon.FanAngleStep;
+                float offset = fan + UnityEngine.Random.Range(-0.5f, 0.5f) * _weapon.SpreadDegrees;
                 Vector2 direction = Quaternion.Euler(0f, 0f, offset) * _aim.AimDirection;
                 _pool.Get().Launch(origin, direction, speed, damage, _weapon.ProjectileLifetime, transform.root, _releaseToPool);
                 CombatEvents.RaiseShotFired(origin, direction);
