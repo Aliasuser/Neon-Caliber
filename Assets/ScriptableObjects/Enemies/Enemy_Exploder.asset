@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Enemy_Exploder
   m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Enemies.EnemyData
   MoveSpeed: 2.6
-  MaxHealth: 30
+  MaxHealth: 35
+  PreferredDistance: 0
   ContactDamage: 0
   XpValue: 2

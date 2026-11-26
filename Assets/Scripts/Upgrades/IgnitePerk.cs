@@ -1,15 +1,21 @@
 using NeonCaliber.Combat;
 using NeonCaliber.Core;
+using NeonCaliber.Player;
 using UnityEngine;
 
 namespace NeonCaliber.Upgrades
 {
-    /// <summary>Perk: player bullet hits set the target on fire (BurnEffect).</summary>
+    /// <summary>Perk: player bullet hits set the target on fire (BurnEffect). Burn scales with Damage upgrades.</summary>
     public class IgnitePerk : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float _tickDamage = 3f;
         [SerializeField, Min(0.05f)] private float _tickInterval = 0.5f;
         [SerializeField, Min(0.1f)] private float _duration = 2f;
+
+        private PlayerStats _stats;
+
+        private void Awake() => _stats = GameObject.FindWithTag("Player").GetComponent<PlayerStats>();
+        private float DamageMultiplier => _stats != null ? _stats.Multiplier(StatType.Damage) : 1f;
 
         private void OnEnable() => CombatEvents.PlayerProjectileHit += OnHit;
         private void OnDisable() => CombatEvents.PlayerProjectileHit -= OnHit;
@@ -25,6 +31,6 @@ namespace NeonCaliber.Upgrades
             burn.Apply(tickDamage, interval, duration);
         }
 
-        private void Ignite(Transform target) => Apply(target, _tickDamage, _tickInterval, _duration);
+        private void Ignite(Transform target) => Apply(target, _tickDamage * DamageMultiplier, _tickInterval, _duration);
     }
 }

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Enemy_Shaman
   m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Enemies.EnemyData
   MoveSpeed: 1.8
-  MaxHealth: 25
+  MaxHealth: 50
   PreferredDistance: 5
   ContactDamage: 1
   XpValue: 3

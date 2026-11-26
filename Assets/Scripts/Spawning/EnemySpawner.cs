@@ -56,13 +56,15 @@ namespace NeonCaliber.Spawning
             if (prefab != null) Spawn(prefab, RandomOffscreenPoint());
         }
 
-        private void Spawn(EnemyDeath prefab, Vector2 position)
+        /// <summary>Spawn a pooled enemy at a position (also used by timed events such as swarms).</summary>
+        public EnemyDeath Spawn(EnemyDeath prefab, Vector2 position)
         {
             ComponentPool<EnemyDeath> pool = GetPool(prefab);
             EnemyDeath enemy = pool.Get(position);
             enemy.SetReleaseAction(pool.Release);
             enemy.GetComponent<Rigidbody2D>().position = position;
             enemy.GetComponent<EnemyChaser>().SetTarget(_target);
+            return enemy;
         }
 
         private ComponentPool<EnemyDeath> GetPool(EnemyDeath prefab)

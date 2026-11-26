@@ -21,12 +21,17 @@ namespace NeonCaliber.Enemies
         public Transform Target => _target;
         /// <summary>When true the enemy stands still (e.g. while a fuse burns). Reset on enable.</summary>
         public bool Halted { get; set; }
+        /// <summary>True while running in a straight line (swarm event) instead of chasing. Reset on enable.</summary>
+        public bool IsPassingThrough { get; private set; }
+
+        private Vector2 _passVelocity;
 
         private void Awake() => _body = GetComponent<Rigidbody2D>();
 
         private void OnEnable()
         {
             Halted = false;
+            IsPassingThrough = false;
             _health.Initialize(_data.MaxHealth);
             if (_target == null)
             {
@@ -38,8 +43,21 @@ namespace NeonCaliber.Enemies
         /// <summary>Used by spawners to assign the target directly.</summary>
         public void SetTarget(Transform target) => _target = target;
 
+        /// <summary>Run straight in a fixed direction, ignoring the target (swarm event).</summary>
+        public void SetPassThrough(Vector2 direction, float speed)
+        {
+            IsPassingThrough = true;
+            _passVelocity = direction.normalized * speed;
+        }
+
         private void FixedUpdate()
         {
+            if (IsPassingThrough && !_health.IsDead)
+            {
+                _body.linearVelocity = _passVelocity;
+                return;
+            }
+
             if (_target == null || _health.IsDead || Halted)
             {
                 _body.linearVelocity = Vector2.zero;

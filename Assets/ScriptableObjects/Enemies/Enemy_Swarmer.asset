@@ -13,4 +13,7 @@ MonoBehaviour:
   m_Name: Enemy_Swarmer
   m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Enemies.EnemyData
   MoveSpeed: 2.2
-  MaxHealth: 20
+  MaxHealth: 15
+  PreferredDistance: 0
+  ContactDamage: 1
+  XpValue: 1

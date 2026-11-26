@@ -18,6 +18,8 @@ namespace NeonCaliber.Core
         [SerializeField] private Health _playerHealth;
         [SerializeField] private RunTimer _timer;
         [SerializeField] private UpgradeManager _upgrades;
+        [Tooltip("Optional. Music pauses while the game is paused.")]
+        [SerializeField] private PauseController _pause;
 
         private AudioSource _source;
         private float _targetScale = 1f;
@@ -41,6 +43,7 @@ namespace NeonCaliber.Core
             _timer.Finished += FadeOut;
             _upgrades.DraftOpened += OnDraftOpened;
             _upgrades.DraftClosed += OnDraftClosed;
+            if (_pause != null) _pause.PausedChanged += OnPausedChanged;
         }
 
         private void OnDisable()
@@ -49,6 +52,13 @@ namespace NeonCaliber.Core
             _timer.Finished -= FadeOut;
             _upgrades.DraftOpened -= OnDraftOpened;
             _upgrades.DraftClosed -= OnDraftClosed;
+            if (_pause != null) _pause.PausedChanged -= OnPausedChanged;
+        }
+
+        private void OnPausedChanged(bool paused)
+        {
+            if (paused) _source.Pause();
+            else _source.UnPause();
         }
 
         private void OnDraftOpened(System.Collections.Generic.IReadOnlyList<UpgradeData> offers) => _targetScale = _draftDuck;

@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using NeonCaliber.Combat;
 using NeonCaliber.Core;
+using NeonCaliber.Player;
 using NeonCaliber.Utilities;
 using UnityEngine;
 
@@ -19,6 +20,11 @@ namespace NeonCaliber.Upgrades
         [SerializeField, Min(0.05f)] private float _burnInterval = 0.5f;
         [SerializeField, Min(0.1f)] private float _burnDuration = 2f;
 
+        private PlayerStats _stats;
+
+        private void Awake() => _stats = GameObject.FindWithTag(PlayerTag).GetComponent<PlayerStats>();
+        private float DamageMultiplier => _stats != null ? _stats.Multiplier(StatType.Damage) : 1f;
+
         private void OnEnable() => CombatEvents.BurningEnemyDied += OnBurningEnemyDied;
         private void OnDisable() => CombatEvents.BurningEnemyDied -= OnBurningEnemyDied;
 
@@ -32,11 +38,12 @@ namespace NeonCaliber.Upgrades
             Hits.Clear();
 
             CombatEvents.RaiseExplosion(position, _radius);
+            float multiplier = DamageMultiplier;
             foreach (var t in targets)
             {
                 if (t == null || !t.gameObject.activeInHierarchy) continue;
-                IgnitePerk.Apply(t, _burnTickDamage, _burnInterval, _burnDuration);
-                if (t.TryGetComponent(out IDamageable target)) target.TakeDamage(_damage);
+                IgnitePerk.Apply(t, _burnTickDamage * multiplier, _burnInterval, _burnDuration);
+                if (t.TryGetComponent(out IDamageable target)) target.TakeDamage(_damage * multiplier);
             }
         }
     }
