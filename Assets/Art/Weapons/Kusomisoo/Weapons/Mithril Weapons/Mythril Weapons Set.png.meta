@@ -1,0 +1,951 @@
+fileFormatVersion: 2
+guid: a13137f3191cb0e4bba5443be44b0cbf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1483601745164725632
+    second: Mythril Weapons Set_0
+  - first:
+      213: -260936582147358727
+    second: Mythril Weapons Set_1
+  - first:
+      213: 4786204366361960815
+    second: Mythril Weapons Set_2
+  - first:
+      213: -345106777668076742
+    second: Mythril Weapons Set_3
+  - first:
+      213: -5353014978452753372
+    second: Mythril Weapons Set_4
+  - first:
+      213: 7642951735757064534
+    second: Mythril Weapons Set_5
+  - first:
+      213: 8113612865651213639
+    second: Mythril Weapons Set_6
+  - first:
+      213: -7542929807555395841
+    second: Mythril Weapons Set_7
+  - first:
+      213: 5027736433700386997
+    second: Mythril Weapons Set_8
+  - first:
+      213: -2001285783829664911
+    second: Mythril Weapons Set_9
+  - first:
+      213: 1305781993324306240
+    second: Mythril Weapons Set_10
+  - first:
+      213: 2185291870132972201
+    second: Mythril Weapons Set_11
+  - first:
+      213: -1853230576466576636
+    second: Mythril Weapons Set_12
+  - first:
+      213: 1933837948162574562
+    second: Mythril Weapons Set_13
+  - first:
+      213: 6451438066158084259
+    second: Mythril Weapons Set_14
+  - first:
+      213: -5208020958275579471
+    second: Mythril Weapons Set_15
+  - first:
+      213: -6584924420424412574
+    second: Mythril Weapons Set_16
+  - first:
+      213: 8685079782708066075
+    second: Mythril Weapons Set_17
+  - first:
+      213: -824167021834635156
+    second: Mythril Weapons Set_18
+  - first:
+      213: -8079709903121741505
+    second: Mythril Weapons Set_19
+  - first:
+      213: 6170579626275319476
+    second: Mythril Weapons Set_20
+  - first:
+      213: 7213662864878243702
+    second: Mythril Weapons Set_21
+  - first:
+      213: 8639598139755684356
+    second: Mythril Weapons Set_22
+  - first:
+      213: -3606163238128192973
+    second: Mythril Weapons Set_23
+  - first:
+      213: 2852137446609386356
+    second: Mythril Weapons Set_24
+  - first:
+      213: 2340506886901835569
+    second: Mythril Weapons Set_25
+  - first:
+      213: -8031790275420510437
+    second: Mythril Weapons Set_26
+  - first:
+      213: -8588581212921752653
+    second: Mythril Weapons Set_27
+  - first:
+      213: -6855223341021391763
+    second: Mythril Weapons Set_28
+  - first:
+      213: -6727794183365573865
+    second: Mythril Weapons Set_29
+  - first:
+      213: 817009639544914465
+    second: Mythril Weapons Set_30
+  - first:
+      213: -1426862192236393573
+    second: Mythril Weapons Set_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mythril Weapons Set_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 97
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0829e4fb210396be0800000000000000
+      internalID: -1483601745164725632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_1
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 97
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffb330af87f06cf0800000000000000
+      internalID: -260936582147358727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_2
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 96
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61ad6743830c6240800000000000000
+      internalID: 4786204366361960815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_3
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 96
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3bb383d63fe53bf0800000000000000
+      internalID: -345106777668076742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_4
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 101
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4247af31d3546b5b0800000000000000
+      internalID: -5353014978452753372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_5
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 101
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659414d0c18311a60800000000000000
+      internalID: 7642951735757064534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_6
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 101
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7450e2ed9e7599070800000000000000
+      internalID: 8113612865651213639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_7
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 101
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe74fedd41225790800000000000000
+      internalID: -7542929807555395841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_8
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 69
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8300bf5ab16c540800000000000000
+      internalID: 5027736433700386997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_9
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 68
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b2bc0de210a34e0800000000000000
+      internalID: -2001285783829664911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_10
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 66
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f523afdc11f1210800000000000000
+      internalID: 1305781993324306240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_11
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 65
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa23d1b067b35e10800000000000000
+      internalID: 2185291870132972201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_12
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 67
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b31da0c900846e0800000000000000
+      internalID: -1853230576466576636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_13
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 67
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e886613e5f56da10800000000000000
+      internalID: 1933837948162574562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_14
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 67
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a029cf6dbc188950800000000000000
+      internalID: 6451438066158084259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_15
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 67
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1d13f188469b7b0800000000000000
+      internalID: -5208020958275579471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 31
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262dec7c026ad94a0800000000000000
+      internalID: -6584924420424412574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_17
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 31
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17bd3efb0a978870800000000000000
+      internalID: 8685079782708066075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_18
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 31
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6874f3d578ff84f0800000000000000
+      internalID: -824167021834635156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_19
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 31
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f390938b6aa1fdf80800000000000000
+      internalID: -8079709903121741505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_20
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 34
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be276a1a7d42a550800000000000000
+      internalID: 6170579626275319476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_21
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 34
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f8e7ee7241c1460800000000000000
+      internalID: 7213662864878243702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_22
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 34
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402634acbb406e770800000000000000
+      internalID: 8639598139755684356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_23
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 34
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332fb4524a554fdc0800000000000000
+      internalID: -3606163238128192973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_24
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47bfdbb75e3d49720800000000000000
+      internalID: 2852137446609386356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_25
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137a324fc962b7020800000000000000
+      internalID: 2340506886901835569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_26
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 4
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17af1b7c49598090800000000000000
+      internalID: -8031790275420510437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_27
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 3
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3943f14ea3fc880800000000000000
+      internalID: -8588581212921752653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_28
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64147e11ba5dd0a0800000000000000
+      internalID: -6855223341021391763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_29
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7134e8ae5d212a2a0800000000000000
+      internalID: -6727794183365573865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_30
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122052f30f9965b00800000000000000
+      internalID: 817009639544914465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mythril Weapons Set_31
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b80506564c23ce0800000000000000
+      internalID: -1426862192236393573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mythril Weapons Set_0: -1483601745164725632
+      Mythril Weapons Set_1: -260936582147358727
+      Mythril Weapons Set_10: 1305781993324306240
+      Mythril Weapons Set_11: 2185291870132972201
+      Mythril Weapons Set_12: -1853230576466576636
+      Mythril Weapons Set_13: 1933837948162574562
+      Mythril Weapons Set_14: 6451438066158084259
+      Mythril Weapons Set_15: -5208020958275579471
+      Mythril Weapons Set_16: -6584924420424412574
+      Mythril Weapons Set_17: 8685079782708066075
+      Mythril Weapons Set_18: -824167021834635156
+      Mythril Weapons Set_19: -8079709903121741505
+      Mythril Weapons Set_2: 4786204366361960815
+      Mythril Weapons Set_20: 6170579626275319476
+      Mythril Weapons Set_21: 7213662864878243702
+      Mythril Weapons Set_22: 8639598139755684356
+      Mythril Weapons Set_23: -3606163238128192973
+      Mythril Weapons Set_24: 2852137446609386356
+      Mythril Weapons Set_25: 2340506886901835569
+      Mythril Weapons Set_26: -8031790275420510437
+      Mythril Weapons Set_27: -8588581212921752653
+      Mythril Weapons Set_28: -6855223341021391763
+      Mythril Weapons Set_29: -6727794183365573865
+      Mythril Weapons Set_3: -345106777668076742
+      Mythril Weapons Set_30: 817009639544914465
+      Mythril Weapons Set_31: -1426862192236393573
+      Mythril Weapons Set_4: -5353014978452753372
+      Mythril Weapons Set_5: 7642951735757064534
+      Mythril Weapons Set_6: 8113612865651213639
+      Mythril Weapons Set_7: -7542929807555395841
+      Mythril Weapons Set_8: 5027736433700386997
+      Mythril Weapons Set_9: -2001285783829664911
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

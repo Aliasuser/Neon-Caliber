@@ -1,0 +1,951 @@
+fileFormatVersion: 2
+guid: a2915c6211567694094a973ba5314734
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7694692547848386273
+    second: Orichalcum Weapons Set_0
+  - first:
+      213: -5483581271176831261
+    second: Orichalcum Weapons Set_1
+  - first:
+      213: -6383430985464733100
+    second: Orichalcum Weapons Set_2
+  - first:
+      213: 6593875843191964947
+    second: Orichalcum Weapons Set_3
+  - first:
+      213: -876531425296453290
+    second: Orichalcum Weapons Set_4
+  - first:
+      213: 6085072894823098819
+    second: Orichalcum Weapons Set_5
+  - first:
+      213: -3146211716217403128
+    second: Orichalcum Weapons Set_6
+  - first:
+      213: -1844342366048967752
+    second: Orichalcum Weapons Set_7
+  - first:
+      213: -3538583286920562585
+    second: Orichalcum Weapons Set_8
+  - first:
+      213: -9219565440555056615
+    second: Orichalcum Weapons Set_9
+  - first:
+      213: 8744834674638613404
+    second: Orichalcum Weapons Set_10
+  - first:
+      213: -1630371445985574662
+    second: Orichalcum Weapons Set_11
+  - first:
+      213: 8434827174374159207
+    second: Orichalcum Weapons Set_12
+  - first:
+      213: 2631754698312240016
+    second: Orichalcum Weapons Set_13
+  - first:
+      213: -7816838753395352480
+    second: Orichalcum Weapons Set_14
+  - first:
+      213: 6182252180513579877
+    second: Orichalcum Weapons Set_15
+  - first:
+      213: 440682524713665535
+    second: Orichalcum Weapons Set_16
+  - first:
+      213: -4994041846531134421
+    second: Orichalcum Weapons Set_17
+  - first:
+      213: -4245687224165865180
+    second: Orichalcum Weapons Set_18
+  - first:
+      213: 2591814663167516537
+    second: Orichalcum Weapons Set_19
+  - first:
+      213: 1422621494301007088
+    second: Orichalcum Weapons Set_20
+  - first:
+      213: -115589445705973646
+    second: Orichalcum Weapons Set_21
+  - first:
+      213: -9201745240944901532
+    second: Orichalcum Weapons Set_22
+  - first:
+      213: 543874117382290017
+    second: Orichalcum Weapons Set_23
+  - first:
+      213: 1426835108884458435
+    second: Orichalcum Weapons Set_24
+  - first:
+      213: 5953994310726912780
+    second: Orichalcum Weapons Set_25
+  - first:
+      213: -4452031731997056462
+    second: Orichalcum Weapons Set_26
+  - first:
+      213: 6705151454427839617
+    second: Orichalcum Weapons Set_27
+  - first:
+      213: -8513899273094615853
+    second: Orichalcum Weapons Set_28
+  - first:
+      213: -1402818129986813233
+    second: Orichalcum Weapons Set_29
+  - first:
+      213: -6885704178142147101
+    second: Orichalcum Weapons Set_30
+  - first:
+      213: 1802264751067560051
+    second: Orichalcum Weapons Set_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 97
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19c6ad55e5f63590800000000000000
+      internalID: -7694692547848386273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_1
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 97
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee158a13e766e3b0800000000000000
+      internalID: -5483581271176831261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_2
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 96
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452272fe65f7967a0800000000000000
+      internalID: -6383430985464733100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_3
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 96
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3158c7eb427228b50800000000000000
+      internalID: 6593875843191964947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_4
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 101
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651fcb0105fe5d3f0800000000000000
+      internalID: -876531425296453290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_5
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 101
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9e948ce85827450800000000000000
+      internalID: 6085072894823098819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_6
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 101
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80980ba0d196654d0800000000000000
+      internalID: -3146211716217403128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_7
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 101
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3a27bc3649766e0800000000000000
+      internalID: -1844342366048967752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_8
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 69
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76837feaf3d64eec0800000000000000
+      internalID: -3538583286920562585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_9
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 68
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9128f3444168d0080800000000000000
+      internalID: -9219565440555056615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_10
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 66
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b6a51fdc4eb5970800000000000000
+      internalID: 8744834674638613404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_11
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 65
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af00716dec1cf59e0800000000000000
+      internalID: -1630371445985574662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_12
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 67
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763326e10a68e0570800000000000000
+      internalID: 8434827174374159207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_13
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 67
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bcdd854fed58420800000000000000
+      internalID: 2631754698312240016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_14
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 67
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cdc55b192058390800000000000000
+      internalID: -7816838753395352480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_15
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 67
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563656b6a95cbc550800000000000000
+      internalID: 6182252180513579877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 31
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3c740eb6e9d1600800000000000000
+      internalID: 440682524713665535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_17
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 31
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c6310766991bab0800000000000000
+      internalID: -4994041846531134421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_18
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 31
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429ed28d6f94415c0800000000000000
+      internalID: -4245687224165865180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_19
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 31
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f9fb144b9f7f320800000000000000
+      internalID: 2591814663167516537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_20
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 34
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc95a136ba2eb310800000000000000
+      internalID: 1422621494301007088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_21
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 34
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27049e4f208556ef0800000000000000
+      internalID: -115589445705973646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_22
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 34
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46286dfc475dc4080800000000000000
+      internalID: -9201745240944901532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_23
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 34
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ab911d0aa3c8700800000000000000
+      internalID: 543874117382290017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_24
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb2d1ac8f22dc310800000000000000
+      internalID: 1426835108884458435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_25
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b039da746d0a250800000000000000
+      internalID: 5953994310726912780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_26
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 4
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2326c854ab43732c0800000000000000
+      internalID: -4452031731997056462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_27
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 3
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c7d5ee8bb7d0d50800000000000000
+      internalID: 6705151454427839617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_28
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc2dbd38bd88d980800000000000000
+      internalID: -8513899273094615853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_29
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc288add750388ce0800000000000000
+      internalID: -1402818129986813233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_30
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed0a6138801170a0800000000000000
+      internalID: -6885704178142147101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Orichalcum Weapons Set_31
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378f6960e3ee20910800000000000000
+      internalID: 1802264751067560051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Orichalcum Weapons Set_0: -7694692547848386273
+      Orichalcum Weapons Set_1: -5483581271176831261
+      Orichalcum Weapons Set_10: 8744834674638613404
+      Orichalcum Weapons Set_11: -1630371445985574662
+      Orichalcum Weapons Set_12: 8434827174374159207
+      Orichalcum Weapons Set_13: 2631754698312240016
+      Orichalcum Weapons Set_14: -7816838753395352480
+      Orichalcum Weapons Set_15: 6182252180513579877
+      Orichalcum Weapons Set_16: 440682524713665535
+      Orichalcum Weapons Set_17: -4994041846531134421
+      Orichalcum Weapons Set_18: -4245687224165865180
+      Orichalcum Weapons Set_19: 2591814663167516537
+      Orichalcum Weapons Set_2: -6383430985464733100
+      Orichalcum Weapons Set_20: 1422621494301007088
+      Orichalcum Weapons Set_21: -115589445705973646
+      Orichalcum Weapons Set_22: -9201745240944901532
+      Orichalcum Weapons Set_23: 543874117382290017
+      Orichalcum Weapons Set_24: 1426835108884458435
+      Orichalcum Weapons Set_25: 5953994310726912780
+      Orichalcum Weapons Set_26: -4452031731997056462
+      Orichalcum Weapons Set_27: 6705151454427839617
+      Orichalcum Weapons Set_28: -8513899273094615853
+      Orichalcum Weapons Set_29: -1402818129986813233
+      Orichalcum Weapons Set_3: 6593875843191964947
+      Orichalcum Weapons Set_30: -6885704178142147101
+      Orichalcum Weapons Set_31: 1802264751067560051
+      Orichalcum Weapons Set_4: -876531425296453290
+      Orichalcum Weapons Set_5: 6085072894823098819
+      Orichalcum Weapons Set_6: -3146211716217403128
+      Orichalcum Weapons Set_7: -1844342366048967752
+      Orichalcum Weapons Set_8: -3538583286920562585
+      Orichalcum Weapons Set_9: -9219565440555056615
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
