@@ -14,7 +14,8 @@ namespace NeonCaliber.Upgrades
         private void OnEnable() => CombatEvents.PlayerProjectileHit += OnHit;
         private void OnDisable() => CombatEvents.PlayerProjectileHit -= OnHit;
 
-        private void OnHit(ProjectileHit hit) => Ignite(hit.Target);
+        // Weapon hits only (Generation 0) — summons ignite once Linked Systems makes their hits count.
+        private void OnHit(ProjectileHit hit) { if (hit.Generation == 0) Ignite(hit.Target); }
 
         /// <summary>Also used by other perks (e.g. Flashpoint) to spread fire.</summary>
         public static void Apply(Transform target, float tickDamage, float interval, float duration)

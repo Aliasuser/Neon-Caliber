@@ -468,6 +468,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 5d9b7fa1ee501b64babd211878131743, type: 2}
   - {fileID: 11400000, guid: f9062cfcfb6b94b478b1ef2a6d56e0e7, type: 2}
   - {fileID: 11400000, guid: 7c66b54a17540c14c981b6c8f7fd48b7, type: 2}
+  - {fileID: 11400000, guid: 413156735c99b1f4cba19ef048377c8a, type: 2}
+  - {fileID: 11400000, guid: b0988be21b4e0ac4fa6f1e3ed1b59f96, type: 2}
+  - {fileID: 11400000, guid: f600ba2a2dae61a46b801e9ee572751f, type: 2}
   _choicesPerDraft: 3
 --- !u!1 &362402260
 GameObject:

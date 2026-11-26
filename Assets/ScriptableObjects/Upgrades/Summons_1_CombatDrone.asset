@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c4b6323832303c41a338a4a91d01e77, type: 3}
+  m_Name: Summons_1_CombatDrone
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Upgrades.UpgradeData
+  Title: COMBAT DRONE
+  Description: A DRONE SHOOTS THE NEAREST ENEMY
+  Stat: 9
+  Amount: 0
+  MaxStacks: 1
+  Tree: 4
+  Tier: 1
+  Prerequisite: {fileID: 0}
+  PerkPrefab: {fileID: 2523435025604541210, guid: ed3c547fd205c9f4bbee25da989c66ac, type: 3}
