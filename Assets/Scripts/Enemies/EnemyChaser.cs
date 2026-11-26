@@ -17,11 +17,15 @@ namespace NeonCaliber.Enemies
         private Rigidbody2D _body;
 
         public Vector2 Velocity => _body.linearVelocity;
+        public Transform Target => _target;
+        /// <summary>When true the enemy stands still (e.g. while a fuse burns). Reset on enable.</summary>
+        public bool Halted { get; set; }
 
         private void Awake() => _body = GetComponent<Rigidbody2D>();
 
         private void OnEnable()
         {
+            Halted = false;
             _health.Initialize(_data.MaxHealth);
             if (_target == null)
             {
@@ -35,7 +39,7 @@ namespace NeonCaliber.Enemies
 
         private void FixedUpdate()
         {
-            if (_target == null || _health.IsDead)
+            if (_target == null || _health.IsDead || Halted)
             {
                 _body.linearVelocity = Vector2.zero;
                 return;

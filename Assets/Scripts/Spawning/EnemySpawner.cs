@@ -1,44 +1,59 @@
+using System.Collections.Generic;
 using NeonCaliber.Enemies;
 using NeonCaliber.Utilities;
 using UnityEngine;
 
 namespace NeonCaliber.Spawning
 {
-    /// <summary>Spawns pooled enemies just outside the camera view on a timer.</summary>
+    /// <summary>Spawns pooled enemies (weighted by WaveData) just outside the camera view on a timer.</summary>
     public class EnemySpawner : MonoBehaviour
     {
         [SerializeField] private WaveData _wave;
         [SerializeField] private Transform _target;
 
-        private ComponentPool<EnemyDeath> _pool;
-        private System.Action<EnemyDeath> _releaseToPool;
+        private readonly Dictionary<EnemyDeath, ComponentPool<EnemyDeath>> _pools =
+            new Dictionary<EnemyDeath, ComponentPool<EnemyDeath>>();
         private Camera _camera;
         private float _nextSpawnTime;
 
-        public int AliveCount => _pool.CountActive;
-
-        private void Awake()
+        public int AliveCount
         {
-            _camera = Camera.main;
-            var poolRoot = new GameObject($"Pool_{_wave.EnemyPrefab.name}").transform;
-            _pool = new ComponentPool<EnemyDeath>(_wave.EnemyPrefab, poolRoot, 32, 256);
-            _releaseToPool = _pool.Release;
+            get
+            {
+                int alive = 0;
+                foreach (var pool in _pools.Values) alive += pool.CountActive;
+                return alive;
+            }
         }
+
+        private void Awake() => _camera = Camera.main;
 
         private void Update()
         {
-            if (Time.time < _nextSpawnTime || _pool.CountActive >= _wave.MaxAlive) return;
+            if (Time.time < _nextSpawnTime || AliveCount >= _wave.MaxAlive) return;
 
             _nextSpawnTime = Time.time + _wave.SpawnInterval;
-            Spawn(RandomOffscreenPoint());
+            EnemyDeath prefab = _wave.PickEnemy();
+            if (prefab != null) Spawn(prefab, RandomOffscreenPoint());
         }
 
-        private void Spawn(Vector2 position)
+        private void Spawn(EnemyDeath prefab, Vector2 position)
         {
-            EnemyDeath enemy = _pool.Get(position);
-            enemy.SetReleaseAction(_releaseToPool);
+            ComponentPool<EnemyDeath> pool = GetPool(prefab);
+            EnemyDeath enemy = pool.Get(position);
+            enemy.SetReleaseAction(pool.Release);
             enemy.GetComponent<Rigidbody2D>().position = position;
             enemy.GetComponent<EnemyChaser>().SetTarget(_target);
+        }
+
+        private ComponentPool<EnemyDeath> GetPool(EnemyDeath prefab)
+        {
+            if (_pools.TryGetValue(prefab, out var pool)) return pool;
+
+            var poolRoot = new GameObject($"Pool_{prefab.name}").transform;
+            pool = new ComponentPool<EnemyDeath>(prefab, poolRoot, 32, 256);
+            _pools.Add(prefab, pool);
+            return pool;
         }
 
         /// <summary>Random point on a rectangle just outside the camera's view.</summary>

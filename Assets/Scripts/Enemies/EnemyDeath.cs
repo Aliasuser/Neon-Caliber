@@ -24,7 +24,14 @@ namespace NeonCaliber.Enemies
         private void OnDied()
         {
             CombatEvents.RaiseEnemyKilled(transform.position, _data != null ? _data.XpValue : 0);
+            Remove();
+        }
 
+        /// <summary>Remove without announcing a kill (no XP), e.g. after self-detonating.</summary>
+        public void RemoveWithoutReward() => Remove();
+
+        private void Remove()
+        {
             if (_release != null) _release(this);
             else gameObject.SetActive(false);
         }

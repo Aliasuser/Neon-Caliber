@@ -12,7 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b47e059c3baa3544b994e35eb0c3807f, type: 3}
   m_Name: Wave_Test
   m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Spawning.WaveData
-  EnemyPrefab: {fileID: 7270079577180408217, guid: ef2655c907aa5f646a3414b211385fd4, type: 3}
+  Enemies:
+  - Prefab: {fileID: 7270079577180408217, guid: ef2655c907aa5f646a3414b211385fd4, type: 3}
+    Weight: 4
+  - Prefab: {fileID: 3695437182110641335, guid: 82a050289a1ebe642b2ae113f19115ec, type: 3}
+    Weight: 1
   SpawnInterval: 1
   MaxAlive: 25
   SpawnMargin: 1.5
