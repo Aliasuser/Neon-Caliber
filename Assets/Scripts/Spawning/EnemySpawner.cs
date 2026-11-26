@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using NeonCaliber.Core;
 using NeonCaliber.Enemies;
 using NeonCaliber.Utilities;
 using UnityEngine;
@@ -10,11 +11,19 @@ namespace NeonCaliber.Spawning
     {
         [SerializeField] private WaveData _wave;
         [SerializeField] private Transform _target;
+        [Tooltip("Source of elapsed run time for the wave ramp.")]
+        [SerializeField] private RunTimer _timer;
+        [Tooltip("Play-test only: added to elapsed time to jump into later stages.")]
+        [SerializeField, Min(0f)] private float _debugElapsedOffset;
 
         private readonly Dictionary<EnemyDeath, ComponentPool<EnemyDeath>> _pools =
             new Dictionary<EnemyDeath, ComponentPool<EnemyDeath>>();
         private Camera _camera;
-        private float _nextSpawnTime;
+        private float _spawnCooldown;
+        private float _fallbackElapsed;
+
+        /// <summary>Run time driving the wave ramp (seconds).</summary>
+        public float Elapsed => (_timer != null ? _timer.Elapsed : _fallbackElapsed) + _debugElapsedOffset;
 
         public int AliveCount
         {
@@ -26,14 +35,24 @@ namespace NeonCaliber.Spawning
             }
         }
 
-        private void Awake() => _camera = Camera.main;
+        private void Awake()
+        {
+            _camera = Camera.main;
+            if (_timer == null) Debug.LogWarning("EnemySpawner: no RunTimer assigned; the wave ramp uses its own clock.", this);
+        }
 
         private void Update()
         {
-            if (Time.time < _nextSpawnTime || AliveCount >= _wave.MaxAlive) return;
+            // Scaled time: spawning (and the ramp) pauses during the level-up draft.
+            _fallbackElapsed += Time.deltaTime;
+            _spawnCooldown -= Time.deltaTime;
+            if (_spawnCooldown > 0f) return;
 
-            _nextSpawnTime = Time.time + _wave.SpawnInterval;
-            EnemyDeath prefab = _wave.PickEnemy();
+            float elapsed = Elapsed;
+            if (AliveCount >= _wave.GetMaxAlive(elapsed)) return; // retry next frame, spawns as soon as a slot frees
+
+            _spawnCooldown = _wave.GetSpawnInterval(elapsed);
+            EnemyDeath prefab = _wave.PickEnemy(elapsed, Random.value);
             if (prefab != null) Spawn(prefab, RandomOffscreenPoint());
         }
 

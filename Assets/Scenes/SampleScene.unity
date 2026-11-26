@@ -1480,8 +1480,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 111ff65f3e475d24da13fb1d3c3f791f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Spawning.EnemySpawner
-  _wave: {fileID: 11400000, guid: c60c6f5939e998a4ea08769205d207b6, type: 2}
+  _wave: {fileID: 11400000, guid: 91771f4d8a4e88a418e4bdda68400f0c, type: 2}
   _target: {fileID: 7907792318001725181}
+  _timer: {fileID: 36351119}
+  _debugElapsedOffset: 0
 --- !u!4 &933064302
 Transform:
   m_ObjectHideFlags: 0
