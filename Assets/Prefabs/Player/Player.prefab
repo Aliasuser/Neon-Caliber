@@ -20,6 +20,7 @@ GameObject:
   - component: {fileID: 1781764109645513224}
   - component: {fileID: 6284143853294041021}
   - component: {fileID: 4058155348064727815}
+  - component: {fileID: 5950636362758071307}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -151,6 +152,7 @@ MonoBehaviour:
   _input: {fileID: 2330047516857937117}
   _aim: {fileID: 1698880148042011267}
   _muzzle: {fileID: 203443638260947174}
+  _stats: {fileID: 5950636362758071307}
 --- !u!114 &581268750671956626
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -166,6 +168,7 @@ MonoBehaviour:
   _character: {fileID: 11400000, guid: b6e05a06e3c7abf459f67e2aca3eae03, type: 2}
   _input: {fileID: 2330047516857937117}
   _weapon: {fileID: 6031841459821074102}
+  _stats: {fileID: 5950636362758071307}
 --- !u!114 &1193184196648549634
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -228,6 +231,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Player.PlayerVitals
   _character: {fileID: 11400000, guid: b6e05a06e3c7abf459f67e2aca3eae03, type: 2}
   _health: {fileID: 7231081409468916459}
+  _stats: {fileID: 5950636362758071307}
   _disableOnDeath:
   - {fileID: 2330047516857937117}
   - {fileID: 581268750671956626}
@@ -249,6 +253,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Player.PlayerExperience
   _curve: {fileID: 11400000, guid: ae5f4f49e4eefdf4eb1acbf1800f08e5, type: 2}
+--- !u!114 &5950636362758071307
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000197505106751577}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1994f28ebf019d040b4397c1ab0ff7a5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NeonCaliber.Player.PlayerStats
 --- !u!1 &2496513439432161594
 GameObject:
   m_ObjectHideFlags: 0

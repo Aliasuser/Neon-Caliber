@@ -1,0 +1,99 @@
+using System;
+using System.Collections.Generic;
+using NeonCaliber.Player;
+using UnityEngine;
+
+namespace NeonCaliber.Upgrades
+{
+    /// <summary>
+    /// On level-up: pauses the game and offers random upgrades; applies the chosen one to PlayerStats.
+    /// Queues multiple level-ups. UI listens to DraftOpened/DraftClosed and calls Choose().
+    /// </summary>
+    public class UpgradeManager : MonoBehaviour
+    {
+        [SerializeField] private PlayerExperience _experience;
+        [SerializeField] private PlayerStats _stats;
+        [Tooltip("Disabled while the draft is open so clicks don't fire the weapon.")]
+        [SerializeField] private PlayerInputReader _input;
+        [SerializeField] private List<UpgradeData> _upgradePool = new List<UpgradeData>();
+        [SerializeField, Min(1)] private int _choicesPerDraft = 3;
+
+        private readonly Dictionary<UpgradeData, int> _stacks = new Dictionary<UpgradeData, int>();
+        private readonly List<UpgradeData> _offers = new List<UpgradeData>();
+        private readonly List<UpgradeData> _candidates = new List<UpgradeData>();
+        private int _pendingDrafts;
+
+        /// <summary>(offered upgrades) — show the cards.</summary>
+        public event Action<IReadOnlyList<UpgradeData>> DraftOpened;
+        public event Action DraftClosed;
+
+        public bool IsDraftOpen { get; private set; }
+
+        public int StacksOf(UpgradeData upgrade) => _stacks.TryGetValue(upgrade, out int n) ? n : 0;
+
+        private void OnEnable() => _experience.LeveledUp += OnLeveledUp;
+        private void OnDisable() => _experience.LeveledUp -= OnLeveledUp;
+
+        private void OnLeveledUp(int level)
+        {
+            _pendingDrafts++;
+            if (!IsDraftOpen) OpenDraft();
+        }
+
+        private void OpenDraft()
+        {
+            BuildOffers();
+            if (_offers.Count == 0)
+            {
+                _pendingDrafts = 0; // everything maxed out
+                return;
+            }
+
+            IsDraftOpen = true;
+            Time.timeScale = 0f;
+            _input.enabled = false;
+            DraftOpened?.Invoke(_offers);
+        }
+
+        /// <summary>Called by the UI with one of the offered upgrades.</summary>
+        public void Choose(UpgradeData upgrade)
+        {
+            if (!IsDraftOpen || !_offers.Contains(upgrade)) return;
+
+            _stacks[upgrade] = StacksOf(upgrade) + 1;
+            _stats.Add(upgrade.Stat, upgrade.Amount);
+            _pendingDrafts--;
+
+            if (_pendingDrafts > 0)
+            {
+                BuildOffers();
+                if (_offers.Count > 0) { DraftOpened?.Invoke(_offers); return; }
+            }
+            CloseDraft();
+        }
+
+        private void CloseDraft()
+        {
+            _pendingDrafts = 0;
+            IsDraftOpen = false;
+            Time.timeScale = 1f;
+            _input.enabled = true;
+            DraftClosed?.Invoke();
+        }
+
+        private void BuildOffers()
+        {
+            _offers.Clear();
+            _candidates.Clear();
+            foreach (var u in _upgradePool)
+                if (u != null && StacksOf(u) < u.MaxStacks) _candidates.Add(u);
+
+            while (_offers.Count < _choicesPerDraft && _candidates.Count > 0)
+            {
+                int i = UnityEngine.Random.Range(0, _candidates.Count);
+                _offers.Add(_candidates[i]);
+                _candidates.RemoveAt(i);
+            }
+        }
+    }
+}

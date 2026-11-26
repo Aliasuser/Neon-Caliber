@@ -14,6 +14,8 @@ namespace NeonCaliber.Spawning
         [SerializeField] private Transform _player;
         [SerializeField] private PlayerExperience _experience;
         [SerializeField] private CharacterData _character;
+        [Tooltip("Optional. Pickup-range upgrades.")]
+        [SerializeField] private PlayerStats _stats;
 
         private ComponentPool<XpGem> _pool;
         private Action<XpGem> _releaseToPool;
@@ -31,7 +33,8 @@ namespace NeonCaliber.Spawning
         private void OnEnemyKilled(Vector2 position, int xpValue)
         {
             if (xpValue <= 0) return;
-            _pool.Get(position).Init(xpValue, _player, _experience, _character.PickupRadius, _releaseToPool);
+            float radius = _character.PickupRadius * (_stats != null ? _stats.Multiplier(Upgrades.StatType.PickupRadius) : 1f);
+            _pool.Get(position).Init(xpValue, _player, _experience, radius, _releaseToPool);
         }
     }
 }

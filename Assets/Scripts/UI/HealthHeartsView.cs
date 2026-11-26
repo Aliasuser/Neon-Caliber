@@ -15,12 +15,12 @@ namespace NeonCaliber.UI
 
         private readonly List<Image> _hearts = new List<Image>();
 
-        private void OnEnable() => _health.Damaged += OnDamaged;
-        private void OnDisable() => _health.Damaged -= OnDamaged;
+        private void OnEnable() => _health.Changed += OnChanged;
+        private void OnDisable() => _health.Changed -= OnChanged;
 
         private void Start() => Refresh();
 
-        private void OnDamaged(float amount, float remaining) => Refresh();
+        private void OnChanged(float current, float max) => Refresh();
 
         private void Refresh()
         {

@@ -14,6 +14,8 @@ namespace NeonCaliber.Combat
 
         /// <summary>(damage taken, health remaining).</summary>
         public event Action<float, float> Damaged;
+        /// <summary>(current, max) after any change: damage, max increase, reset.</summary>
+        public event Action<float, float> Changed;
         public event Action Died;
 
         public float Max => _maxHealth;
@@ -35,6 +37,16 @@ namespace NeonCaliber.Combat
         {
             Current = _maxHealth;
             _invulnerableUntil = 0f;
+            Changed?.Invoke(Current, _maxHealth);
+        }
+
+        /// <summary>Raise max health and heal by the same amount (e.g. a max-heart upgrade).</summary>
+        public void IncreaseMax(float amount)
+        {
+            if (amount <= 0f || IsDead) return;
+            _maxHealth += amount;
+            Current += amount;
+            Changed?.Invoke(Current, _maxHealth);
         }
 
         public void TakeDamage(float amount)
@@ -45,6 +57,7 @@ namespace NeonCaliber.Combat
             if (!IsDead && _invulnerableAfterHit > 0f) _invulnerableUntil = Time.time + _invulnerableAfterHit;
 
             Damaged?.Invoke(amount, Current);
+            Changed?.Invoke(Current, _maxHealth);
             if (IsDead) Died?.Invoke();
         }
     }

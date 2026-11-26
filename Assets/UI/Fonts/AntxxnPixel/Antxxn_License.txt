@@ -1,0 +1,35 @@
+UI, ICONS & FONTS - LICENSE
+(applies to the free and the full edition)
+
+YOU MAY
+- use the UI graphics, icons and fonts in an unlimited number of personal and
+  commercial projects, for example games, apps, videos, trailers and prototypes;
+- modify them in any way;
+- embed the fonts and ship all files as part of a compiled / packaged project
+  (e.g. inside a game build);
+- use the fonts in images, logos, store pages and marketing for your project.
+
+YOU MAY NOT
+- sell, share or give away the files themselves (PNG, TTF, JSON), modified or
+  unmodified, on their own or as part of another asset pack, template, font
+  collection, library or collection;
+- claim that you created the original assets.
+
+Credit is appreciated but not required.
+
+The assets are provided "as is", without warranty of any kind.
+
+--------------------------------------------------------------------
+DEUTSCHE ZUSAMMENFASSUNG (verbindlich ist der englische Text oben)
+
+ERLAUBT
+- Nutzung in beliebig vielen privaten und kommerziellen Projekten;
+- Veraendern; Schriften einbetten und alles als Teil eines fertigen Projekts ausliefern;
+- Schriften in Bildern, Logos und Werbung fuer das eigene Projekt verwenden.
+
+NICHT ERLAUBT
+- Die Dateien selbst (veraendert oder unveraendert) verkaufen, verschenken oder
+  weitergeben, auch nicht in einem anderen Asset-Paket oder einer Schriftensammlung;
+- behaupten, die Original-Assets selbst erstellt zu haben.
+
+Namensnennung ist willkommen, aber nicht Pflicht. Keine Gewaehrleistung.
